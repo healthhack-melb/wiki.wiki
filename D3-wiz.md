@@ -1,7 +1,10 @@
-D3 wiz
+Team members
 -----
-
-Sean Fleming - .Net, SQL Server, XSLT/XPATH, build and deployment automation
+Scientist: Jarny Choi - ...
+Person 1:
+Person 2:
+Person 3:
+Dev: Sean Fleming - .Net, SQL Server, XSLT/XPATH, build and deployment automation
 
 
 The Problem
