@@ -26,6 +26,18 @@ and calculate risk graph.  Other inputs can include:
 * BrCA2
 * PRS percentiles (low, med low, med high, high) (pull down 1-4)
 
+Dependent upon risk various risk prevention strategies can be suggested. 
+
+## Further challenges 
+
+Family history (breast cancer)
+* 1st degree, age of diagnosis 
+* 2nd degree, age of diagnosis
+
+Family history (ovarian cancer)
+* 1st degree, age of diagnosis
+* 2nd degree, age of diagnosis
+
 Treatment: chemo prevention
 
 The Solution
