@@ -1,18 +1,25 @@
 ## Communicating breast cancer risk to the every day person
 
-* Alison - Scientist
-* Lucy - Data visualisation analyst
-* Kathy - Developer, Designer, Analyst
-* Rachel - Developer
-* Yin - Developer, Data visualisation
-* Zaf - Developer, Data Analyst
-* Andrew - Analyst, Project management
+## Team
+
+* Alison - Scientist, Product owner (Molecular Biologist & Genetics Doctor)
+* Andrew - Analyst, PM (Balsamiq, JIRA, Confluence, Medicine)
+* Anna - UX
+* Jacinta - Developer, UI Designer (Perl)
+* Kathy - Developer, Designer, Analyst (PHP, js, D3, Photoshop, Illustrator)
+* Lawrence - Designer
+* Lucy - Data visualisation analyst (SQL, Qliqview)
+* Rachel - Developer (Node.js, D3)
+* Yin - Developer, Data visualisation (js, PHP, C++, D3)
+* Zaf - Developer, Data analyst (SQL, Android, js, Ruby)
+
 
 # The Problem
 
 Create a tool which provides a graph showing a patient's breast cancer risk taking into account their age, BMI, family history and genetic factors.
 
 ## Breast Cancer Background Reading
+
 * Breast Cancer Background Info (http://canceraustralia.gov.au/affected-cancer/cancer-types/breast-cancer)
 * Breast Cancer Risk Factors (http://canceraustralia.gov.au/affected-cancer/cancer-types/breast-cancer/your-risk/risk-factors)
 * Existing Cancer Risk Calculator (http://canceraustralia.gov.au/affected-cancer/cancer-types/breast-cancer/your-risk/calculate)
