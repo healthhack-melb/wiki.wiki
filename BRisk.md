@@ -1,0 +1,68 @@
+## Communicating breast cancer risk to the every day person
+
+* Alison - Scientist
+* Lucy - Data visualisation analyst
+* Kathy - Developer, Designer, Analyst
+* Rachel - Developer
+* Yin - Developer, Data visualisation
+* Zaf - Developer, Data Analyst
+
+# The Problem
+
+Create a tool which provides a graph showing a patient's breast cancer risk taking into account their age, BMI, family history and genetic factors.
+
+## MVP requirements
+
+Take population risk from health website plus the following inputs:
+
+* year of birth
+* height
+* weight (calculate BMI from these two)
+* family history ( binary originally, has any first degree family member been diagnosed with breast cancer)
+
+and calculate risk graph.  Other inputs can include:
+
+* BrCA1
+* BrCA2
+* PRS percentiles (low, med low, med high, high) (pull down 1-4)
+
+
+
+The Solution
+-----------
+
+Describe your solution.
+
+Application/Relevance
+-------
+
+Describe how your project is saving the world.
+
+Datasets
+-------
+
+Links to datasets used.
+
+
+Links
+-----
+
++ Link to [github repository](http://example.com)
++ Link to [running examples](http://example.com) where appropriate
+
+Tech stack
+------
+
++ Tech X
++ Tech Y
+
+Tradeoffs/analysis
+-----
+
+What went well, what would you have done better?
+
+Future functionality
+--------
+
+What do you want to do next?
+
