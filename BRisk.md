@@ -6,6 +6,7 @@
 * Rachel - Developer
 * Yin - Developer, Data visualisation
 * Zaf - Developer, Data Analyst
+* Andrew - Analyst, Project management
 
 # The Problem
 
@@ -25,7 +26,7 @@ and calculate risk graph.  Other inputs can include:
 
 * BrCA1
 * BrCA2
-* PRS percentiles (low, med low, med high, high) (pull down 1-4)
+* PRS percentiles / quartiles (low, med low, med high, high) (pull down 1-4)
 
 Dependent upon risk various risk prevention strategies can be suggested. 
 
@@ -36,8 +37,8 @@ Family history (breast cancer)
 * 2nd degree, age of diagnosis, gender
 
 Family history (ovarian cancer)
-* 1st degree, age of diagnosis, gender
-* 2nd degree, age of diagnosis, gender
+* 1st degree, age of diagnosis
+* 2nd degree, age of diagnosis
 
 Ideal scenario: users can build a family tree listing all family members (grandparents, aunts, uncles, cousins, children and immediate family) who were diagnosed with breast cancer before the age of 55 or ovarian cancer before the age of 60.
 
@@ -68,13 +69,14 @@ Links to datasets used.
 Links
 -----
 
-+ Link to [github repository](http://example.com)
-+ Link to [running examples](http://example.com) where appropriate
++ App @ http://healthhack.herokuapp.com/
++ Git @ https://github.com/rkstedman/healthhack
++ Wiki ... you're here! (https://github.com/healthhack-melb/wiki/wiki/BRisk)
 
 Tech stack
 ------
 
-+ Tech X
++ dc.js - Dimensional Charting Javascript Library (http://nickqizhu.github.io/dc.js/)
 + Tech Y
 
 Tradeoffs/analysis
@@ -86,4 +88,3 @@ Future functionality
 --------
 
 What do you want to do next?
-
