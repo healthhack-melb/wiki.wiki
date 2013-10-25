@@ -1,4 +1,4 @@
-## Communicating exim sequencing possibilities to the every day person
+## Communicating whole exome sequencing (WES) possibilities to the every day person
 
 ## Team
 
