@@ -1,11 +1,11 @@
-## Communicating breast cancer risk to the every day person
+## Communicating exim sequencing possibilities to the every day person
 
 ## Team
 
 * Alison - Scientist, Product owner (Molecular Biologist & Genetics Doctor)
 * Andrew - Analyst, PM (Balsamiq, JIRA, Confluence, Medicine)
 * Anna - UX
-* Jacinta - Developer, UI Designer (Perl)
+* Jacinta - Developer, UI Designer (Perl, PHP, JS (JQuery))
 * Kathy - Developer, Designer, Analyst (PHP, js, D3, Photoshop, Illustrator)
 * Lawrence - Designer
 * Lucy - Data visualisation analyst (SQL, Qliqview)
@@ -16,7 +16,11 @@
 
 # The Problem
 
-Create a tool which provides a graph showing a patient's breast cancer risk taking into account their age, BMI, family history and genetic factors.
+Create a tool which assists a client to determine what their base risk for genetic issues from a full genetic test.
+
+
+***
+
 
 ## Breast Cancer Background Reading
 
