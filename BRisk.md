@@ -40,6 +40,12 @@ Family history (ovarian cancer)
 
 Treatment: chemo prevention
 
+# Calculations:
+
+Basic: Age/population risk x family history risk x BMI risk
+BRCA1 or BRCA2: BRCA x age/population risk x BMI risk
+PRS: PRS risk x age/population risk x BMI risk
+
 The Solution
 -----------
 
