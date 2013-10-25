@@ -1,3 +1,8 @@
 ## Team pages for healthhack melb
 
-[[Team Page Template]]
+### Instructions
+1. Create a link in the list below to a page for your team
+2. Click on the new link, edit this page and copy paste the [Team Page Template](https://raw.github.com/healthhack-melb/wiki/master/project_template.md) into it
+3. Customise!
+
++ [[Sample Team Page]]
