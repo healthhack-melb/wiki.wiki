@@ -12,6 +12,13 @@
 
 Create a tool which provides a graph showing a patient's breast cancer risk taking into account their age, BMI, family history and genetic factors.
 
+## Breast Cancer Background Reading
+* Breast Cancer Background Info (http://canceraustralia.gov.au/affected-cancer/cancer-types/breast-cancer)
+* Breast Cancer Risk Factors (http://canceraustralia.gov.au/affected-cancer/cancer-types/breast-cancer/your-risk/risk-factors)
+* Existing Cancer Risk Calculator (http://canceraustralia.gov.au/affected-cancer/cancer-types/breast-cancer/your-risk/calculate)
+* Evidence about Breast Cancer Risk Factors 2009(http://canceraustralia.gov.au/sites/default/files/publications/rfrw-breast-cancer-risk-factors-a-review-of-the-evidence_504af03f5c512.pdf)
+* Breast Cancer in Australia Overview 2012 (http://www.aihw.gov.au/publication-detail/?id=10737423008)
+
 ## MVP requirements
 
 Take population risk from health website plus the following inputs:
@@ -62,13 +69,13 @@ Describe how your project is saving the world.
 
 Datasets
 -------
-
-Links to datasets used.
+* Incidence of Breast Cancer (http://www.aihw.gov.au/WorkArea/DownloadAsset.aspx?id=10737423059)
+* Further datasets available (http://www.aihw.gov.au/publication-detail/?id=10737423008)
 
 
 Links
 -----
-
++ Web @ www.brisk.org.au (subject to change)
 + App @ http://healthhack.herokuapp.com/
 + Git @ https://github.com/rkstedman/healthhack
 + Wiki ... you're here! (https://github.com/healthhack-melb/wiki/wiki/BRisk)
@@ -88,3 +95,12 @@ Future functionality
 --------
 
 What do you want to do next?
+
+
+Day 1 Pics
+--------
+![Day 1 - Tasks](http://yconsult.com.au/healthhack2013/day1/Day1_Mission.jpeg)
+![Day 1 - BRisk Team](http://yconsult.com.au/healthhack2013/day1/Day1_BRisk_Team.jpeg)
+![Day 1 - Data Entry Form](http://yconsult.com.au/healthhack2013/day1/Day1_Data_entry_fields.jpeg)
+![Day 1 - 1st Mockup](http://yconsult.com.au/healthhack2013/day1/Day1_Mockup_1.jpeg)
+![Day 1 - Only 30mins left today plan of attack](http://yconsult.com.au/healthhack2013/day1/Day1_30mins_left_plan.jpeg)
