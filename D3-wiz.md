@@ -1,7 +1,7 @@
 Team members
 -----
 + Scientist: Jarny Choi - ...
-+ Person 1:
++ Strategy: Lewis Lee - problem definition, solution design, communication & presentation
 + Person 2:
 + Person 3:
 + Dev: Sean Fleming - .Net, SQL Server, XSLT/XPATH, build and deployment automation
