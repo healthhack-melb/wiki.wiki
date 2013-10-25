@@ -31,14 +31,16 @@ Dependent upon risk various risk prevention strategies can be suggested.
 ## Further challenges 
 
 Family history (breast cancer)
-* 1st degree, age of diagnosis 
-* 2nd degree, age of diagnosis
+* 1st degree, age of diagnosis, gender
+* 2nd degree, age of diagnosis, gender
 
 Family history (ovarian cancer)
-* 1st degree, age of diagnosis
-* 2nd degree, age of diagnosis
+* 1st degree, age of diagnosis, gender
+* 2nd degree, age of diagnosis, gender
 
-Treatment: chemo prevention
+Ideal scenario: users can build a family tree listing all family members (grandparents, aunts, uncles, cousins, children and immediate family) who were diagnosed with breast cancer before the age of 55 or ovarian cancer before the age of 60.
+
+Treatment: chemo prevention (Tamoxifen reduces risk by 40%)
 
 # Calculations:
 
