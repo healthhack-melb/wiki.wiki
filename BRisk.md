@@ -15,6 +15,7 @@ Create a tool which provides a graph showing a patient's breast cancer risk taki
 
 Take population risk from health website plus the following inputs:
 
+* gender
 * year of birth
 * height
 * weight (calculate BMI from these two)
