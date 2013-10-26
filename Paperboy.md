@@ -33,7 +33,7 @@ Links
 -----
 
 + Here's our current [GitHub repository](https://github.com/sordina/health-hack).
-+ Here's a [live demo](paperboy.meteor.com).
++ Here's a [live demo](http://paperboy.meteor.com).
 
 Tech stack
 ------
