@@ -5,7 +5,7 @@ Team name & bio
 -----
 
 + Tan Nguyen - scientist, leader, superstar
-+ Ken
++ Ken Pang - scientist
 + Lyndon Maydwell - coder extraordinaire
 + Fred Michna - GIS guru
 + Lilly Ryan - novice coder, idea bouncer
@@ -32,7 +32,7 @@ At the moment we are working from cached PubMed search results for "Type I IFN".
 Links
 -----
 
-+ Here's our current [GitHub repository](https://github.com/sordina/health-hack)
++ Here's our current [GitHub repository](https://github.com/sordina/health-hack).
 
 Tech stack
 ------
