@@ -4,7 +4,7 @@ Team project template
 Our researcher friend [Dr. Robyn A. Lyndley](http://au.linkedin.com/pub/robyn-a-lindley/8/677/b66/) has a problem with automation of, having enter and manage patient records with mutation data and creating comparison frameworks within the TSM Test approach presented in her paper published in [Cancer Genetics Journal](http://www.cancergeneticsjournal.org/article/PIIS2210776213000690/abstract)
 
 
-Team name & bio
+HealthHack Team name & bio
 -----
 
 Team Lead - [Leon-Gerard Vandenberg](www.linkedin.com/in/leongvandenberg/) at leon.g.vandenberg@gmail.com   CXO -Silicon Valley experience -see http://about.me/LGVandenberg
@@ -16,9 +16,9 @@ Team Lead - [Leon-Gerard Vandenberg](www.linkedin.com/in/leongvandenberg/) at le
 * duy.q.vu@gmail.com   Duy Vu (R...
 * perryn.fowler@gmail.com   Perryn Fowler (Progammer...
 
-Melville Diagnotics	Executive		
-* CSO/CEO/Founder [Dr. Robyn A. Lyndley](http://au.linkedin.com/pub/robyn-a-lindley/8/677/b66/) at robyn@melvilleanalytics.com		Dr. Robyn A. Lindley
-* remco@marcelis.com.au		Remco Marcelis
+Melville Diagnostics P/L	_Executive_		
+* CSO/CEO/Founder [Dr. Robyn A. Lyndley](http://au.linkedin.com/pub/robyn-a-lindley/8/677/b66/) at robyn@melvilleanalytics.com
+* CFO [Remco Marcelis](http://au.linkedin.com/in/remcomarcelis) at remco@marcelis.com.au
 
 The Problem
 ----------
