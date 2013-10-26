@@ -1,13 +1,12 @@
 Team Members
 -----
 
-* Andy Kitchen (Developer)
-* Jono Chang (Developer)
-* Toby Sargeant (Data scientist)
-* Sally Hunter (Biologist)
-* Maria Doyle (Bioinformatician)
-
-
+* Andy Kitchen (Developer, <a href="http://www.silverpond.com.au">Silverpond</a>)
+* Jono Chang (Developer, <a href="http://www.silverpond.com.au">Silverpond</a>)
+* Toby Sargeant (Data scientist, <a href="http://www.wehi.edu.au/">Walter and Eliza Hall Institute</a>)
+* Sally Hunter (Biologist, <a href="http://www.petermac.org/">Peter MacCallum Cancer Centre</a>)
+* Maria Doyle (Bioinformatician, <a href="http://www.petermac.org/">Peter MacCallum Cancer Centre</a>)
+* Les Kitchen (Developer, <a href="http://www.cis.unimelb.edu.au/">Computing and Information Systems, University of Melbourne</a>)
 
 The Problem
 ----------
