@@ -7,7 +7,7 @@ Our researcher friend [Dr. Robyn A. Lyndley](au.linkedin.com/pub/robyn-a-lindley
 Team name & bio
 -----
 
-Team Lead - [Leon-Gerard Vandenberg](www.linkedin.com/in/leongvandenberg/) leon.g.vandenberg@gmail.com   CXO -Silicon Valley experience -see http://about.me/LGVandenberg
+Team Lead - [Leon-Gerard Vandenberg](www.linkedin.com/in/leongvandenberg/) at leon.g.vandenberg@gmail.com   CXO -Silicon Valley experience -see http://about.me/LGVandenberg
 
 * eakmeemana@gmail.com   Eric Akeemana  (.NET, ...
 * william.a.dahl@gmail.com   William Dahl (Excel, SQL Server, Testing)
