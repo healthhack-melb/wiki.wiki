@@ -1,5 +1,4 @@
 
-
 Use this as a template for your team's page.
 
 Team name & bio
