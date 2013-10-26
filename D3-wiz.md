@@ -2,8 +2,8 @@ Team members
 -----
 + Scientist: Jarny Choi - ...
 + Strategy: Lewis Lee - problem definition, solution design, communication & presentation
-+ Person 2:
-+ Person 3:
++ Dev: Tom Wilczynski - Bioinformatics, Dev and Design
++ Dev/Opsie: Han-Qing Tan - Sysadmin, and other bits and bobs...
 + Dev: Sean Fleming - .Net, SQL Server, XSLT/XPATH, build and deployment automation
 
 
