@@ -1,16 +1,15 @@
-PAPERBOY - search medical publications intelligently
-============
-
+Search medical publications intelligently
+-----
 
 Team name & bio
 -----
 
-Tan Nguyen - scientist, leader, superstar
-Ken
-Lyndon Maydwell - coder extraordinaire
-Fred Michna - GIS guru
-Lilly Ryan - novice coder, idea bouncer
-Bronwyn Dixon
++ Tan Nguyen - scientist, leader, superstar
++ Ken
++ Lyndon Maydwell - coder extraordinaire
++ Fred Michna - GIS guru
++ Lilly Ryan - novice coder, idea bouncer
++ Bronwyn Dixon
 
 
 The Problem
