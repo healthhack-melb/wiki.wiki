@@ -4,8 +4,8 @@ Team Members
 * Andy Kitchen (Developer)
 * Jono Chang (Developer)
 * Toby Sargeant (Data scientist)
-* Sally Hunter (Biology)
-* Maria Doyle (Bioinformatics)
+* Sally Hunter (Biologist)
+* Maria Doyle (Bioinformatician)
 
 
 
