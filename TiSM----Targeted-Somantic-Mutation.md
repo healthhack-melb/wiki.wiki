@@ -10,9 +10,9 @@ Team name & bio
 Team Lead - [Leon-Gerard Vandenberg](www.linkedin.com/in/leongvandenberg/) leon.g.vandenberg@gmail.com   CXO -Silicon Valley experience
 
 * eakmeemana@gmail.com   Eric Akeemana  (.NET, ...
-* william.a.dahl@gmail.com   William Dahl (Excel,....
+* william.a.dahl@gmail.com   William Dahl (Excel, SQL Server, Testing)
 * chow.ruijie@gmail.com   RJ Chow (...)
-* psgope@gmail.com   Partha Sarathi Gope (Bioinfomaticatics,  ...)
+* psgope@gmail.com   Partha Sarathi Gope (Molecular Biologist)
 * duy.q.vu@gmail.com   Duy Vu (R...
 * perryn.fowler@gmail.com   Perryn Fowler (Progammer...
 
@@ -38,7 +38,8 @@ Describe how your project is saving the world.
 Datasets
 -------
 
-Links to datasets used.
+ftp://ftp.sanger.ac.uk/pub/CGP/cosmic/
+-> fasta.tgz
 
 
 Links
