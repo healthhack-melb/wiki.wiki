@@ -6,5 +6,5 @@
 3. Customise!
 
 + [[Sample Team Page]]
-* [[BRisk]]
+* [[GeKnow]]
 + [[d3-wiz]]
