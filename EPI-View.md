@@ -7,6 +7,8 @@ Michael Walker, PhD student, MSB-group, Pathology, MDHS, Uni of Melbourne (walke
 
 Philip Goebel, Amateur Dev, Physiotherapist (philgoebel@gmail.com)
 
+John Kavadias, Software Engineer, Machine Learning (john-kavadias@yahoo.com) 
+
 The Problem
 ----------
 
