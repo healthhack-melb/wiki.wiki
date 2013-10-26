@@ -5,7 +5,8 @@ Our researcher friend [Dr. Robyn A. Lyndley](http://au.linkedin.com/pub/robyn-a-
 
 ***
 
-The importance of codon context for understanding the Ig-like somatic hypermutation strand-biased patterns in TP53 mutations in breast cancer
+**The importance of codon context for understanding the Ig-like somatic hypermutation strand-biased patterns in TP53 mutations in breast cancer**
+
 Robyn A. Lindley
 
 Cancer Genetics 1 June 2013 (volume 206 issue 6 Pages 222-226 DOI: 10.1016/j.cancergen.2013.05.016) 
@@ -17,7 +18,7 @@ Cancer Genetics 1 June 2013 (volume 206 issue 6 Pages 222-226 DOI: 10.1016/j.can
 HealthHack Team name & bio
 -----
 
-Team Lead - [Leon-Gerard Vandenberg](www.linkedin.com/in/leongvandenberg/) at leon.g.vandenberg@gmail.com   CXO -Silicon Valley experience -see http://about.me/LGVandenberg
+Team Lead - [Leon-Gerard Vandenberg](http://www.linkedin.com/in/leongvandenberg/) at leon.g.vandenberg@gmail.com   CXO -Silicon Valley experience -see http://about.me/LGVandenberg
 
 * eakmeemana@gmail.com   Eric Akeemana  (.NET, ...
 * william.a.dahl@gmail.com   William Dahl (Excel, SQL Server, Testing)
@@ -51,15 +52,16 @@ TSM Test is a Novel genetic algorithm to discover and expose mutation data and D
 
 Datasets
 -------
-The export sheets are updated with each COSMIC release, the file can be found here : ftp://ftp.sanger.ac.uk/pub/CGP/cosmic/data_export/CosmicCompleteExport_v[xx]_[release date].tsv.gz. This file contains all the samples analysed for every gene in COSMIC found with/without mutation.
+The exported sheets are updated with each COSMIC release, the file can be found here : ftp://ftp.sanger.ac.uk/pub/CGP/cosmic/data_export/CosmicCompleteExport_v[xx]_[release date].tsv.gz. 
+**This file contains all the samples analysed for every gene in COSMIC found with/without mutation.**
 
 ftp://ftp.sanger.ac.uk/pub/CGP/cosmic/
 -> fasta.tgz
 
-Restrictions/Data Sharing:
+**Restrictions/Data Sharing:**
 
-Code of Access
-Data sharing policies will only be sustainable if researchers commit to:
+**Code of Access**
+COSMIC Data sharing policies will only be sustainable if researchers and users of this demonstration commit to:
 
 * conducting appropriate research
 * protecting the confidentiality of managed access data sets
