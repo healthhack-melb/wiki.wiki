@@ -40,8 +40,6 @@ Describe how your project is saving the world.
 
 Datasets
 -------
-* Incidence of Breast Cancer (http://www.aihw.gov.au/WorkArea/DownloadAsset.aspx?id=10737423059)
-* Further datasets available (http://www.aihw.gov.au/publication-detail/?id=10737423008)
 
 
 Links
@@ -49,7 +47,7 @@ Links
 + Web @ www.brisk.org.au (subject to change)
 + App @ http://healthhack.herokuapp.com/
 + Git @ https://github.com/rkstedman/healthhack
-+ Wiki ... you're here! (https://github.com/healthhack-melb/wiki/wiki/BRisk)
++ Wiki ... you're here! (https://github.com/healthhack-melb/wiki/wiki/GeKnow)
 
 Tech stack
 ------
@@ -72,6 +70,4 @@ Day 1 Pics
 --------
 ![Day 1 - Tasks](http://yconsult.com.au/healthhack2013/day1/Day1_Mission.jpeg)
 ![Day 1 - BRisk Team](http://yconsult.com.au/healthhack2013/day1/Day1_BRisk_Team.jpeg)
-![Day 1 - Data Entry Form](http://yconsult.com.au/healthhack2013/day1/Day1_Data_entry_fields.jpeg)
-![Day 1 - 1st Mockup](http://yconsult.com.au/healthhack2013/day1/Day1_Mockup_1.jpeg)
 ![Day 1 - Only 30mins left today plan of attack](http://yconsult.com.au/healthhack2013/day1/Day1_30mins_left_plan.jpeg)
