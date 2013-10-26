@@ -9,14 +9,13 @@ Team members
 
 The Problem
 ----------
-Help Jarny visualise gene interactions, possibly through d3
+Currently Biologists are generating vast amounts of data identifying the interactions of genes in a cell within a given context. A common representation of this data is to display the genes through a relationship graph consisting of genes represented as nodes on the graph and lines signifying an interaction relationship between the genes. 
 
-Describe the problem in your own words.
 
 The Solution
 -----------
 
-Our Team is developing a Web application aimed at geneticists / biologists that are currently generating a static graph to visualize the relationship between specific genes within a cell. The web application we are creating adds useful analysis features to the graph such as zooming in and out of critical sections, as well the ability to change the amount of gene data presented by collapsing branches of the gene graph. 
+Our Team is developing a Web application aimed at biologists that are currently generating a static graph to visualize the relationship between specific genes within a cell. The web application we are creating adds useful analysis features to the graph such as zooming in and out of critical sections, as well the ability to change the amount of gene data presented by collapsing branches of the gene graph. 
 
 Application/Relevance
 -------
