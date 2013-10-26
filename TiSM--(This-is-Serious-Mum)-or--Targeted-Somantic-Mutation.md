@@ -1,13 +1,13 @@
 Team project template
 ============
 
-Our researcher friend [Robyn A. Lyndley](au.linkedin.com/pub/robyn-a-lindley/8/677/b66/) has a problem with automation of entering and managing patient and comparison data within the TSM Test presented in her paper published in [Cancer Genetics Journal](http://www.cancergeneticsjournal.org/article/PIIS2210776213000690/abstract)
+Our researcher friend [Dr. Robyn A. Lyndley](au.linkedin.com/pub/robyn-a-lindley/8/677/b66/) has a problem with automation of, having enter and manage patient records with mutation data and creating comparison frameworks within the TSM Test approach presented in her paper published in [Cancer Genetics Journal](http://www.cancergeneticsjournal.org/article/PIIS2210776213000690/abstract)
 
 
 Team name & bio
 -----
 
-Team Lead - [Leon-Gerard Vandenberg](www.linkedin.com/in/leongvandenberg/) leon.g.vandenberg@gmail.com   CXO -Silicon Valley experience
+Team Lead - [Leon-Gerard Vandenberg](www.linkedin.com/in/leongvandenberg/) leon.g.vandenberg@gmail.com   CXO -Silicon Valley experience -see http://about.me/LGVandenberg
 
 * eakmeemana@gmail.com   Eric Akeemana  (.NET, ...
 * william.a.dahl@gmail.com   William Dahl (Excel, SQL Server, Testing)
