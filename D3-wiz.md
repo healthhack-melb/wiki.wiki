@@ -16,9 +16,9 @@ Describe the problem in your own words.
 The Solution
 -----------
 
-Describe your solution.
+Our Team is developing a Web application aimed at geneticists / biologists that are currently generating a static graph to visualize the relationship between specific genes within a cell. The web application we are creating adds useful analysis features to the graph such as zooming in and out of critical sections, as well the ability to change the amount of gene data presented by collapsing branches of the gene graph. These dynamic additions to the visualization of gene data, are hoped to improve the field experts to better process and understand and consequently present their research work to an academic audience promoting further progress in the field of gene research. 
 
-We will when we work out what it is
+An additional feature to note is the standardization of data used for graph generation to allow an easy entry to the tool for researchers not familiar with the web application. 
 
 Application/Relevance
 -------
