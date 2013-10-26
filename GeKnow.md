@@ -28,6 +28,20 @@ Take population risk from health website plus the following inputs:
 
 Ideal scenario for family history: users can build a family tree listing all family members (grandparents, aunts, uncles, cousins, children and immediate family) who were diagnosed with breast cancer before the age of 55 or ovarian cancer before the age of 60.
 
+## Initial text
+
+### Purpose
+
+GeKnow explains the possible results of genetic testing (WES).  This discussion will take about 45 minutes with your genetic specialist. Your risks are influenced by a number of factors including your ethnicity, age and family history.
+
+A full whole exome sequencing (WES) may show a genetic component to your disease, but it is possible that no result will be found.  Because this test examines the full exome, it is also possible that predispositions to other diseases may also be found.
+
+* Data usage (retention)
+
+
+
+* Possible results
+
 The Solution
 -----------
 
