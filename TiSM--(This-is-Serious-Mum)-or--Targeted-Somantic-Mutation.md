@@ -39,7 +39,7 @@ TSM Test has been presented in her paper and validated by Dr. Lyndley manually d
 The Solution
 -----------
 
-The TiSIM solution for Robyn uses a combination of File Handling and string manipulation routines to manage and pre-process and then manipulate CSV Files downloaded directly from COSMIC database and add Codon data from retrieved cDNA structures (per Gene) also from [COSMIC - Catalog of Somantic Mutations in Cancer](http://cancer.sanger.ac.uk/cancergenome/projects/cosmic/) using FTP service from COSMIC
+The TiSIM team for Robyn uses a combination of file handling & string manipulation routines to manage and pre-process, error check, then manipulate CSV Files downloaded directly from COSMIC database and add Codon data from retrieved cDNA structures (per Gene) also from [COSMIC - Catalog of Somantic Mutations in Cancer](http://cancer.sanger.ac.uk/cancergenome/projects/cosmic/) using FTP service from COSMIC
 
 
 Application/Relevance
