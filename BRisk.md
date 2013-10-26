@@ -1,4 +1,4 @@
-## Communicating whole exome sequencing (WES) possibilities to the every day person
+## Communicating Whole Exome Sequencing (WES) possibilities to the every day person
 
 ## Team
 
@@ -13,22 +13,9 @@
 * Yin - Developer, Data visualisation (js, PHP, C++, D3)
 * Zaf - Developer, Data analyst (SQL, Android, js, Ruby)
 
-
 # The Problem
 
 Create a tool which assists a client to determine what their base risk for genetic issues from a full genetic test.
-
-
-***
-
-
-## Breast Cancer Background Reading
-
-* Breast Cancer Background Info (http://canceraustralia.gov.au/affected-cancer/cancer-types/breast-cancer)
-* Breast Cancer Risk Factors (http://canceraustralia.gov.au/affected-cancer/cancer-types/breast-cancer/your-risk/risk-factors)
-* Existing Cancer Risk Calculator (http://canceraustralia.gov.au/affected-cancer/cancer-types/breast-cancer/your-risk/calculate)
-* Evidence about Breast Cancer Risk Factors 2009(http://canceraustralia.gov.au/sites/default/files/publications/rfrw-breast-cancer-risk-factors-a-review-of-the-evidence_504af03f5c512.pdf)
-* Breast Cancer in Australia Overview 2012 (http://www.aihw.gov.au/publication-detail/?id=10737423008)
 
 ## MVP requirements
 
@@ -36,37 +23,10 @@ Take population risk from health website plus the following inputs:
 
 * gender
 * year of birth
-* height
-* weight (calculate BMI from these two)
-* family history ( binary originally, has any first degree family member been diagnosed with breast cancer)
+* family history ( initially free text )
+* ethnicity
 
-and calculate risk graph.  Other inputs can include:
-
-* BrCA1
-* BrCA2
-* PRS percentiles / quartiles (low, med low, med high, high) (pull down 1-4)
-
-Dependent upon risk various risk prevention strategies can be suggested. 
-
-## Further challenges 
-
-Family history (breast cancer)
-* 1st degree, age of diagnosis, gender
-* 2nd degree, age of diagnosis, gender
-
-Family history (ovarian cancer)
-* 1st degree, age of diagnosis
-* 2nd degree, age of diagnosis
-
-Ideal scenario: users can build a family tree listing all family members (grandparents, aunts, uncles, cousins, children and immediate family) who were diagnosed with breast cancer before the age of 55 or ovarian cancer before the age of 60.
-
-Treatment: chemo prevention (Tamoxifen reduces risk by 40%)
-
-# Calculations:
-
-Basic: Age/population risk x family history risk x BMI risk
-BRCA1 or BRCA2: BRCA x age/population risk x BMI risk
-PRS: PRS risk x age/population risk x BMI risk
+Ideal scenario for family history: users can build a family tree listing all family members (grandparents, aunts, uncles, cousins, children and immediate family) who were diagnosed with breast cancer before the age of 55 or ovarian cancer before the age of 60.
 
 The Solution
 -----------
