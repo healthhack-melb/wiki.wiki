@@ -3,17 +3,12 @@ Use this as a template for your team's page.
 Team name & bio
 -----
 
-List of your team members and your assorted superpowers.
-
+Matt Ritchie, Medical Researcher/Bioinformatician working in genomics
+Michael Walker, PhD student, MSB-group, Pathology, MDHS, Uni of Melbourne
+Philip Goebel, Amateur Dev, Physiotherapist
 
 The Problem
 ----------
-
-Describe the problem in your own words.
-
-Epiview
-
-1st on on projects page
 
 Visualise lots of genomic data - being able to look at macro vs micro view of epigenetic data - at the moment can only see one or the other but working towards being able to see both views side by side and be able to zoom in and out - both need different tool - need to make software that will bring the two tools together - won't be able to finish by the weekend
 Found some R packages that we think could be useful
@@ -27,17 +22,18 @@ Important because useful for biologists who generate a lot of genomic data
 The Solution
 -----------
 
-Describe your solution.
+A web application that biologists can load genome data files to visualise.
 
 Application/Relevance
 -------
 
-Describe how your project is saving the world.
+Pretty genome pictures!
 
 Datasets
 -------
 
-Links to datasets used.
+Various R libraries
+Shiny
 
 
 Links
