@@ -1,7 +1,8 @@
 Team project template
 ============
 
-Use this as a template for your team's page.
+Our researcher [Robyn A. Lyndley](au.linkedin.com/pub/robyn-a-lindley/8/677/b66/) has a problem with automation of other patient and comparison data within the TSM Test presented in [Cancer Genetics Journal](http://www.cancergeneticsjournal.org/article/PIIS2210776213000690/abstract)
+
 
 Team name & bio
 -----
