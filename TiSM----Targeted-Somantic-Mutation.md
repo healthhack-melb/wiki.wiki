@@ -1,19 +1,29 @@
 Team project template
 ============
 
-Our researcher [Robyn A. Lyndley](au.linkedin.com/pub/robyn-a-lindley/8/677/b66/) has a problem with automation of other patient and comparison data within the TSM Test presented in [Cancer Genetics Journal](http://www.cancergeneticsjournal.org/article/PIIS2210776213000690/abstract)
+Our researcher friend [Robyn A. Lyndley](au.linkedin.com/pub/robyn-a-lindley/8/677/b66/) has a problem with automation of entering and managing patient and comparison data within the TSM Test presented in her paper published in [Cancer Genetics Journal](http://www.cancergeneticsjournal.org/article/PIIS2210776213000690/abstract)
 
 
 Team name & bio
 -----
 
-List of your team members and your assorted superpowers.
+Team Lead - [Leon-Gerard Vandenberg](www.linkedin.com/in/leongvandenberg/) leon.g.vandenberg@gmail.com   CXO -Silicon Valley experience
 
+* eakmeemana@gmail.com   Eric Akeemana  (.NET, ...
+* william.a.dahl@gmail.com   William Dahl (Excel,....
+* chow.ruijie@gmail.com   RJ Chow (...)
+* psgope@gmail.com   Partha Sarathi Gope (Bioinfomaticatics,  ...)
+* duy.q.vu@gmail.com   Duy Vu (R...
+* perryn.fowler@gmail.com   Perryn Fowler (Progammer...
+
+Melville Diagnotics	Executive		
+* robyn@melvilleanalytics.com		Dr. Robyn A. Lindley
+* remco@marcelis.com.au		Remco Marcelis
 
 The Problem
 ----------
 
-Describe the problem in your own words.
+TSM Test has been validated by Robyn manually dealing with Genomic Data entered into Excel and manually performing manipulations and performing statistical tests.
 
 The Solution
 -----------
