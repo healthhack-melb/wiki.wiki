@@ -1,23 +1,23 @@
-Use this as a template for your team's page.
-
 Team name & bio
 -----
 
-Matt Ritchie, Medical Researcher/Bioinformatician working in genomics
-Michael Walker, PhD student, MSB-group, Pathology, MDHS, Uni of Melbourne
-Philip Goebel, Amateur Dev, Physiotherapist
+Matt Ritchie, Medical Researcher/Bioinformatician working in genomics (mritchie@wehi.edu.au)
+
+Michael Walker, PhD student, MSB-group, Pathology, MDHS, Uni of Melbourne (walkerm1@student.unimelb.edu.au)
+
+Philip Goebel, Amateur Dev, Physiotherapist (philgoebel@gmail.com)
 
 The Problem
 ----------
 
-Visualise lots of genomic data - being able to look at macro vs micro view of epigenetic data - at the moment can only see one or the other but working towards being able to see both views side by side and be able to zoom in and out - both need different tool - need to make software that will bring the two tools together - won't be able to finish by the weekend
-Found some R packages that we think could be useful
-Got dome publicly available data - hope to use to demonstrate but may not work - Andrew has gone to collect from up the street
-Jen suggested to try Shiny - software that works with R to interact with data/plots displays
-by end of weekend aiming to have basic prototype that runs in Shiny
-Chosen three cell types for the prototype and small chromosome but will probably only be able to use one by end of weekend
-Important because useful for biologists who generate a lot of genomic data
+I want to display a heap of genetic information at once…
+We need a simple and highly visually effective software package to display genetic and epigenetic marks, where we can view many different layers of information at once, and easily switch between viewing a single region of one gene, to viewing many genes, to even viewing a whole chromosome.
 
+There are many publicly available datasets that could be used to create such visualisation software, and it would be worth considering the currently available systems for viewing such data (e.g. Galaxy, UCSC Genome Browser, IGV, SeqMonk). While each of these has its benefits, none provide a holistic view of the data that allows optimal visualisation. *Every cell in the body contains all the genes of the genome – the entire DNA content of a cell – but not every cell in the body is the same. For example, a heart cell is very different to a neuron. How can these cells be so different if they all contain the same genes?
+
+The answer is that each cell type turns on, or uses, a distinct set of genes. This means that each cell type makes its own complement of protein products that help determine the cell type’s function.
+
+So what controls whether a gene is turned on or off? We know this is influenced by how easily accessible the gene is to the factors required to turn the gene on: the more tightly packaged the gene is, the less likely it is to be accessible to factors that bind and activate it, and the less likely it will be turned on.* *We now know that the different packaging of the DNA can be correlated with various marks that are made to the DNA, called ‘epigenetic marks’. These epigenetic marks can be considered as punctuation marks in the genome – they allow the cell to interpret how to read the information contained in the DNA sequence. Due to transformational changes in the way we examine these marks throughout the whole genome, biologists are creating a wealth of data that reports not only the DNA sequence, but also the amount of various epigenetic marks, and the amount of different factors bound to the DNA throughout the whole genome. This landslide of data is highly complex, and difficult for bench biologists to interrogate.
 
 The Solution
 -----------
@@ -32,28 +32,20 @@ Pretty genome pictures!
 Datasets
 -------
 
-Various R libraries
-Shiny
-
+Bam files from Encode project (http://genome.ucsc.edu/encode/)
 
 Links
 -----
 
-+ Link to [github repository](http://example.com)
-+ Link to [running examples](http://example.com) where appropriate
+Available from git repository (http://github.com/philgoebel/epiview)
 
 Tech stack
 ------
 
-+ Tech X
-+ Tech Y
-
-Tradeoffs/analysis
------
-
-What went well, what would you have done better?
+We used various R libraries (RCircos)
+Shiny
 
 Future functionality
 --------
 
-What do you want to do next?
+Ability to upload multiple samples
