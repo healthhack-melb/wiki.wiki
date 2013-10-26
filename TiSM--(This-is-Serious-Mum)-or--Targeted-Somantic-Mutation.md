@@ -34,13 +34,19 @@ Melville Diagnostics P/L	_Executive_
 The Problem
 ----------
 
-TSM Test has been presented in her paper and validated by Dr. Lyndley manually dealing with Genomic Data available from COSMIC and entered into Excel and manually performing various tabulations, codon manipulations and performing statistical tests on condon.
+TSM Test has been presented in her paper and validated by Dr. Lyndley. However, this was all manually derived by her dealing with Genomic Data available from COSMIC and entered into Excel and manually performing various tabulations, codon manipulations and performing statistical tests on condon. 
+
+In the future presentations to industry and researchers it is extremely wasteful to have Robyn and others have to perform these manual steps in order to pre-format then perform a TSM Test on patient or sample data.
 
 The Solution
 -----------
 
-The TiSIM team for Robyn uses a combination of file handling & string manipulation routines to manage and pre-process, error check, then manipulate CSV Files downloaded directly from COSMIC database and add Codon data from retrieved cDNA structures (per Gene) also from [COSMIC - Catalog of Somantic Mutations in Cancer](http://cancer.sanger.ac.uk/cancergenome/projects/cosmic/) using FTP service from COSMIC
+The TiSIM team devised a quick solution for Robyn uses a combination of file handling & string manipulation routines to manage and pre-process, error check, then manipulate CSV Files downloaded directly from COSMIC database and add Codon data from retrieved cDNA structures (per Gene) also from [COSMIC - Catalog of Somantic Mutations in Cancer](http://cancer.sanger.ac.uk/cancergenome/projects/cosmic/) using FTP service from COSMIC
 
+Criteria for success for solution was to achieve MVP status with minimal testing over HealthHack Weekend with following deliverables:
+1. Open API and Source Code for dealing with COSMIC Gene and Mutation CSV Files
+2. Source Code and methods to re-structure Codon information around the Mutation point using industry standard Ensembl format
+3. TST Test Tabulation and Statistics result using R
 
 Application/Relevance
 -------
@@ -48,7 +54,7 @@ Melville Diagnostic's TSM Test identifies the protein source of mutations using 
 
 Targeted Somatic Mutation (TSM) test as per  [Cancer Genetics Journal](http://www.cancergeneticsjournal.org/article/PIIS2210776213000690/abstract)
 
-TSM Test is a Novel genetic algorithm to discover and expose mutation data and DNA sequence(s) to identify the proteins that are the likely cause of the mutations which result in High level of specificity for all cancer tissue types for industry clinicians, pathologist, gene therapist, oncologist, etc 
+TSM Test is a Inventive & Novel genetic algorithm to discover and expose mutation data and DNA sequence(s) to identify the proteins that are the likely cause of the mutations which result in High level of specificity for all cancer tissue types for industry clinicians, pathologist, gene therapist, oncologist, etc. 4 Patents are pending for this test.
 
 Datasets
 -------
@@ -89,4 +95,4 @@ What went well, what would you have done better?
 Future functionality
 --------
 
-What do you want to do next?
+What we want to do next is finalise MVP for TST Test so that patient efficacy trials can be streamlined and that TSM Test can start to be used by 
