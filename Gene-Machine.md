@@ -1,22 +1,18 @@
-Team project template
-============
-
-Use this as a template for your team's page.
-
 Team Members
 -----
 
-Andy Kitchen (Developer)
-Jono Chang (Developer)
-Toby Sargeant ()
-Sally Hunter (Biology)
-Maria Doyle (Bioinformatics)
+* Andy Kitchen (Developer)
+* Jono Chang (Developer)
+* Toby Sargeant (Data scientist)
+* Sally Hunter (Biology)
+* Maria Doyle (Bioinformatics)
+
 
 
 The Problem
 ----------
 
-Create a software tool to QC genetic data 
+Create a quality control tool for genetic tests. 
 
 The Solution
 -----------
@@ -43,15 +39,12 @@ Links
 Tech stack
 ------
 
-+ Tech X
-+ Tech Y
+d3 - http://d3js.org/
 
 Tradeoffs/analysis
 -----
 
-What went well, what would you have done better?
+
 
 Future functionality
 --------
-
-What do you want to do next?
