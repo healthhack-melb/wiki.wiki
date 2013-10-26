@@ -45,7 +45,7 @@ ftp://ftp.sanger.ac.uk/pub/CGP/cosmic/
 Links
 -----
 
-+ Link to [github repository](http://example.com)
++ Link to [TiSIM github repository](https://github.com/perryn/tism)
 + Link to [running examples](http://example.com) where appropriate
 
 Tech stack
