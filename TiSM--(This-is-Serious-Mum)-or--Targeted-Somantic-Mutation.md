@@ -44,9 +44,13 @@ The Solution
 The TiSIM team devised a quick solution for Robyn uses a combination of file handling & string manipulation routines to manage and pre-process, error check, then manipulate CSV Files downloaded directly from COSMIC database and add Codon data from retrieved cDNA structures (per Gene) also from [COSMIC - Catalog of Somantic Mutations in Cancer](http://cancer.sanger.ac.uk/cancergenome/projects/cosmic/) using FTP service from COSMIC
 
 Criteria for success for solution was to achieve MVP status with minimal testing over HealthHack Weekend with following deliverables:
+
 1. Open API and Source Code for dealing with COSMIC Gene and Mutation CSV Files
+
 2. Source Code and methods to re-structure Codon information around the Mutation point using industry standard Ensembl format
+
 3. TST Test Tabulation and Statistics result using R
+
 
 Application/Relevance
 -------
