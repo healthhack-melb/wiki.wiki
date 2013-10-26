@@ -1,7 +1,17 @@
 Team project template
 ============
 
-Our researcher friend [Dr. Robyn A. Lyndley](http://au.linkedin.com/pub/robyn-a-lindley/8/677/b66/) has a problem with automation of, having enter and manage patient records with mutation data and creating comparison frameworks within the TSM Test approach presented in her paper published in [Cancer Genetics Journal](http://www.cancergeneticsjournal.org/article/PIIS2210776213000690/abstract)
+Our researcher friend [Dr. Robyn A. Lyndley](http://au.linkedin.com/pub/robyn-a-lindley/8/677/b66/) has a problem with automation of, having enter and manage patient records with mutation data and creating comparison frameworks within the TSM Test approach presented in her paper published in [Cancer Genetics Journal](http://www.cancergeneticsjournal.org/article/PIIS2210776213000690/abstract) Volume 206, Issue 6 , Pages 222-226, June 2013
+
+***
+
+The importance of codon context for understanding the Ig-like somatic hypermutation strand-biased patterns in TP53 mutations in breast cancer
+Robyn A. Lindley
+
+Cancer Genetics 1 June 2013 (volume 206 issue 6 Pages 222-226 DOI: 10.1016/j.cancergen.2013.05.016) 
+
+***
+
 
 
 HealthHack Team name & bio
@@ -23,7 +33,7 @@ Melville Diagnostics P/L	_Executive_
 The Problem
 ----------
 
-TSM Test has been validated by Robyn manually dealing with Genomic Data entered into Excel and manually performing manipulations and performing statistical tests.
+TSM Test has been presented in her paper and validated by Dr. Lyndley manually dealing with Genomic Data available from COSMIC and entered into Excel and manually performing various tabulations, codon manipulations and performing statistical tests on condon.
 
 The Solution
 -----------
