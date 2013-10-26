@@ -11,7 +11,7 @@ The Problem
 ----------
 Currently Biologists are generating vast amounts of data identifying the interactions of genes in a cell within a given context. A common representation of this data is to display the genes through a relationship graph consisting of genes represented as nodes and lines signifying an interaction relationship between the genes. 
 
-
+![Image 2](https://raw.github.com/hqtan/healthhack2013/master/images/Screen%20Shot%202013-10-26%20at%2010.24.18%20PM.png)
 
 The Solution
 -----------
