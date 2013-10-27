@@ -22,12 +22,14 @@ The Solution
 After considering various alternatives, we settled on a web-based
 data-visualization tool.  The experimental data is fetched in
 JSON format from the server, displayed in SVG, and manipulated
-interactively via the `d3` framework.
+interactively via the `d3` framework.  Python is used for the
+server-side data-wrangling into JSON.
 
 In its current form, the visualization tool displays for each
 gene, a scatterplot of reads for each sample.  This view can be
 scrolled, zoomed, and sorted.  Individual samples can be picked
-out and highlighted.
+out and highlighted.  Users can readily see which probes or
+samples are behaving badly.
 
 Application/Relevance
 -------
@@ -37,7 +39,9 @@ The new generation of DNA sequencing technologies are transforming medical resea
 Datasets
 -------
 
-An in-house targeted sequencing dataset was used.
+An in-house targeted sequencing dataset was used.  Since this
+data is sensitive, dummy data is used for the publicly deployed
+sample webpage.
 
 
 Links
@@ -53,7 +57,9 @@ Links
 Tech stack
 ------
 
-d3 - http://d3js.org/
+d3 - [http://d3js.org/](http://d3js.org/), Javascript visualization framework
+
+Python
 
 Tradeoffs/analysis
 -----
