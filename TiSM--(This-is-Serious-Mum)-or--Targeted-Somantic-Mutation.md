@@ -35,9 +35,9 @@ The Problem
 ----------
 
 TSM Test has been presented in her paper and validated by [Dr. Robyn A. Lyndley (http://au.linkedin.com/pub/robyn-a-lindley/8/677/b66/)
-The veracity of the TSM test is directly verified by several large databases of cancer patient mutations (e.g. [Sanger Welcome Trust COSMIC database](http://cancer.sanger.ac.uk/cancergenome/projects/cosmic/) in the UK, and [WHO’s IARC database of TP53 gene mutations](http://p53.iarc.fr/) in France. The Applicant has relied on these sources to validate the test, and publish the results in a high level peer reviewed journal. The database structure, the method of determining the source of a mutation using some known motifs for each mutagenic protein included in the test are revealed in the priority publication. The technical veracity of the methods used is revealed in the research database used by the applicant, and now published online as supplementary material. All source cancer mutation data are publicly available in the WHO’s IARC database. 
+The veracity of the TSM test is directly verified by several large databases of cancer patient mutations (e.g. [Sanger Welcome Trust COSMIC database](http://cancer.sanger.ac.uk/cancergenome/projects/cosmic/) in the UK, and [WHO’s IARC database of TP53 gene mutations](http://p53.iarc.fr/) in France. Robyn's research has relied on these sources to validate the test, and publish the results in Cancer Genetics Journal. Each mutagenic protein included in the test are revealed in the priority publication. The technical veracity of the methods used is revealed in the research database used by Dr. Lyndley, and published online as supplementary material in an Excel file. All source cancer mutation data are publicly available in the WHO’s IARC database. 
 
-In the future presentations to industry and researchers it is extremely wasteful to have Robyn and others have to perform these manual data wrangling steps in order to pre-format genomic data and make ready the necessary files and codon analysis to perform a TSM Test on various patient or sample data.
+In the future presentations to industry and researchers it is extremely wasteful to have Robyn and others have to perform these manual time consuming data wrangling steps in order to pre-format genomic data and make ready the necessary files, gene references and codon analysis to perform a TSM Test on various patient or sample data.
 
 The Solution
 -----------
@@ -65,10 +65,11 @@ TSM Test is a Inventive & Novel genetic algorithm to discover and expose mutatio
 
 Datasets
 -------
-The exported sheets are updated with each COSMIC release, the file can be found here : ftp://ftp.sanger.ac.uk/pub/CGP/cosmic/data_export/CosmicCompleteExport_v[xx]_[release date].tsv.gz. 
+The exported sheets are updated with each COSMIC release, the file can be found here : 
+[ftp://ftp.sanger.ac.uk/pub/CGP/cosmic/data_export/CosmicCompleteExport_v[xx]_[release date].tsv.gz](ftp://ftp.sanger.ac.uk/pub/CGP/cosmic/data_export/CosmicCompleteExport_v[xx]_[release date].tsv.gz)
 **This file contains all the samples analysed for every gene in COSMIC found with/without mutation.**
 
-ftp://ftp.sanger.ac.uk/pub/CGP/cosmic/
+see also ftp://ftp.sanger.ac.uk/pub/CGP/cosmic/
 -> fasta.tgz
 
 **Restrictions/Data Sharing:**
@@ -82,7 +83,7 @@ COSMIC Data sharing policies will only be sustainable if researchers and users o
 * respecting rights to first publication and to acknowledgement
 * sharing, in turn, resulting data and analysis with the research community
 
-We expect developers downloading this code will respect the same data sharing policies
+We expect developers & researchers downloading and using TSM API & source code will respect the same data sharing policies.
 
 Links
 -----
