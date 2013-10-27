@@ -17,7 +17,11 @@
 
 # The Problem
 
-Create a tool which assists a client to determine what their base risk is for genetic health problems from a full genetic test. 
+Before commencing genetic testing patients need to decide whether or not to be informed of additional genetic predispositions discovered during their testing. For example, some people may not wish to know about a predisposition to any diseases which are not treatable for the foreseeable future. 
+
+Often the choices are many, and a level of education is required. The purpose of this design is to aid the clinician in counselling and educating the patient. 
+
+The secondary design is a tool to aid the clinician in educating the patient about their test results and the implications of those test results.
 
 # The Solution
 
