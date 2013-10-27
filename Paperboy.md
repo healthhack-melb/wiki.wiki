@@ -6,7 +6,7 @@ Team name & bio
 
 + Tan Nguyen - scientist, leader, superstar
 + Ken Pang - scientist
-+ Lyndon Maydwell - coder extraordinaire
++ Lyndon Maydwell - coder extraordinaire - (maydwell@gmail.com)
 + Fred Michna - GIS guru
 + Lilly Ryan - novice coder, idea bouncer
 + Bronwyn Dixon - scientist
