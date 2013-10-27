@@ -48,11 +48,9 @@ Links
 -----
 
 + [Our github repo](https://github.com/andykitchen/health-hack)
-+ [A running example](http://health-hack.ljk.id.au/gene-machine/)
-  on dummy data.
-  (Interim link -- might need to be updated.)  Requires
-  Javascript.
-  
++ A [running example](http://gene-machine.herokuapp.com/)
+  on dummy data. Requires Javascript.
+
 
 Tech stack
 ------
