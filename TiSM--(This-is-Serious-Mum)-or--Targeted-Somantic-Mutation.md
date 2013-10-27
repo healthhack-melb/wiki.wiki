@@ -38,7 +38,7 @@ The Problem
 ----------
 
 TSM Test has been presented in her paper and validated by [Dr. Robyn A. Lyndley (http://au.linkedin.com/pub/robyn-a-lindley/8/677/b66/)
-The veracity of the TSM test is directly verified by several large databases of cancer patient mutations (e.g. [Sanger Welcome Trust COSMIC database](http://cancer.sanger.ac.uk/cancergenome/projects/cosmic/) in the UK, and [WHO’s IARC database of TP53 gene mutations](http://p53.iarc.fr/) in France. Robyn's research has relied on these sources to validate the test, and publish the results in Cancer Genetics Journal. 
+The veracity of the TSM test is directly verified by several large databases of cancer patient mutations (e.g. [Sanger Welcome Trust COSMIC database](http://cancer.sanger.ac.uk/cancergenome/projects/cosmic/) in the UK, and [WHO’s IARC database of TP53 gene mutations](http://p53.iarc.fr/) in France). Robyn's research has relied on these sources to validate the test, and publish the results in Cancer Genetics Journal. 
 
 Each mutagenic protein included in the test are revealed in the priority publication. The technical veracity of the methods used is revealed in the research database used by Dr. Lyndley, and published online as supplementary material in an Excel file. All source cancer mutation data are publicly available in the WHO’s IARC database. 
 
