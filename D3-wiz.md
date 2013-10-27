@@ -3,16 +3,23 @@ Team members
 ### Problem Owner
 **Jarny Choi**
 <br/>
-_Problem Owner Walter and Eliza Institute_
+_Walter and Eliza Hall Institute_
+<br />
+jchoi@wehi.edu.au
+
 ### Product Development Team
 + **Lewis Lee**
-_Team Spokespersnon, User Interface Developer_
-+ **Tom Wilczynski**
-_High Level Design_
+<br />_Team Spokesperson, User Interface Developer_ 
+<br /> eelsiwel@gmail.com
++ **Thomas Wilczynski**
+<br />_High Level Design, Document Writer_
+<br />twolf434@gmail.com
 + **Han-Qing Tan**
-_Logical Layer Developer_ 
+<br />_Application Logic, User Interface Developer_
+<br /> hanqing.tan@gmail.com 
 + **Sean Fleming**
-_Data Developer, _
+<br />_Data Integration, Web Deployment_
+<br />seenya@gmail.com
 
 
 The Problem
