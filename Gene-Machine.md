@@ -19,7 +19,15 @@ Targeted genetic screening enables the detection of changes (mutations) in selec
 The Solution
 -----------
 
-Describe your solution.
+After considering various alternatives, we settled on a web-based
+data-visualization tool.  The experimental data is fetched in
+JSON format from the server, displayed in SVG, and manipulated
+interactively via the `d3` framework.
+
+In its current form, the visualization tool displays for each
+gene, a scatterplot of reads for each sample.  This view can be
+scrolled, zoomed, and sorted.  Individual samples can be picked
+out and highlighted.
 
 Application/Relevance
 -------
