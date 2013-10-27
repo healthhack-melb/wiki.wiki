@@ -58,10 +58,14 @@ Tech stack
 Tradeoffs/analysis
 -----
 
-What went well, what would you have done better?
+Deprecation issues with some design.
+Make stuff just work more easily.
+Scraping rather than PubMed API.
 
 Future functionality
 --------
 
-- Live search of Pubmed.
+
+- Live API of Pubmed.
 - Cluster view, Bubble view of key terms, Flagging retraction, Heatmap of density of papers.
+- Other literature databases for other disciplines.
