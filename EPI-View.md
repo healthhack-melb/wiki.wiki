@@ -40,7 +40,7 @@ Bam files from Encode project (http://genome.ucsc.edu/encode/)
 Links
 -----
 
-Available from git repository (http://github.com/philgoebel/epiview)
+Available from git repository (http://github.com/mritchie/epiview)
 
 Tech stack
 ------
@@ -52,14 +52,18 @@ Shiny to interact with R
 Future functionality
 --------
 
-Ability to upload multiple samples.
+Ability to upload multiple samples, and select from existing samples
 
 Ability to zoom in on data from a particular gene in a separate panel
 
 Ability to show multiple plots in the one panel
 
-Handling of more compact file types to speed up data import
+Handling of more compact file types to speed up data upload / import
 
-Sliding scale to determine window size
+Sliding scale to determine visualisation window size
 
 Choice of colour scales
+
+Pointer driven direct interaction with plots / charts for zooming
+
+Animated transitions and manipulation of plots / charts (in browser)
