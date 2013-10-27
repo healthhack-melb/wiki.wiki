@@ -14,7 +14,7 @@ Team name & bio
 
 The Problem
 ----------
-When researchers search for papers in academic databases, they are currently faced with an extremely long list of results which can take days to trawl through, and much of which is irrelevant. What is needed is a more intuitive way of displaying search results which will cluster results together based on user-identified search parameters and allow visual connections to be drawn between relevant articles.
+When medical researchers search for peer reviewed articles and scientific papers in academic databases such as PubMed and Google Scholar, they are currently faced with an extremely long list of results which can take days to trawl through, much of which is irrelevant. What is missing in the current methods of literature searches is the ability to determine or visualise the connections between particular articles. This can become very difficult for anyone who is jumping into a new field of research, such as new PhD students. What is needed is a more intuitive way of displaying search results which will cluster results together based on user-identified search parameters and allow visual connections to be drawn between relevant article.
 
 The Solution
 -----------
