@@ -11,8 +11,10 @@ The Problem
 ----------
 Currently Biologists are generating vast amounts of data identifying the interactions of genes in a cell within a given context. A common representation of this data is to display the genes through a relationship graph consisting of genes represented as nodes and lines signifying an interaction relationship between the genes. 
 
+** Figure 1. Visually Complex Gene Graph**
 ![Image of Complex Gene Graph](https://raw.github.com/hqtan/healthhack2013/master/images/Screen%20Shot%202013-10-27%20at%2010.32.36%20AM.png)
 
+**Figure 2. Gene Relationships within hematlas, celltype (95) **
 ![Image of Genes Relationship within hematlas, celltype (95)  ](https://raw.github.com/hqtan/healthhack2013/master/images/Screen%20Shot%202013-10-27%20at%2010.33.08%20AM.png)
 The Solution
 -----------
