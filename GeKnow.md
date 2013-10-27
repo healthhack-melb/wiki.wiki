@@ -152,7 +152,7 @@ Day 1 Pics
 ![Day 2 - Change of focus](https://www.dropbox.com/s/s3l8mkaopefbszp/20131027_153421.jpg)
 ![Day 2 - Participatory design](https://www.dropbox.com/s/p8tosgx741h6nw3/20131026_185117.jpg)
 ![Day 2 - Participatory design](https://www.dropbox.com/s/p58thlasqb631xh/20131026_185126.jpg)
-![Day 2 - Late night thoughts on extension of idea](https://www.dropbox.com/s/kxcvh7km0b57x9e/20131026_195623.jpg)
+![Day 2 - Late night thoughts on extension of idea(https://www.dropbox.com/s/kxcvh7km0b57x9e/20131026_195623.jpg)
 
 
 ![Day 3 - Final rush](https://www.dropbox.com/s/c1wdmn3tkhk32gj/20131027_153411.jpg)
