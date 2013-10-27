@@ -37,7 +37,7 @@ Links
 
 + [Our github repo](https://github.com/andykitchen/health-hack)
 + [A running example](http://health-hack.ljk.id.au/gene-machine/)
-  on fake data.
+  on dummy data.
   (Interim link -- might need to be updated.)  Requires
   Javascript.  Currently seems to work only in Google Chrome.
   
