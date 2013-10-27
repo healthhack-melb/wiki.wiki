@@ -32,15 +32,18 @@ Currently Biologists are generating vast amounts of data identifying the interac
 
 **Figure 2. Gene Relationships within hematlas, celltype (95)**
 ![Image of Genes Relationship within hematlas, celltype (95)  ](https://raw.github.com/hqtan/healthhack2013/master/images/Screen%20Shot%202013-10-27%20at%2010.33.08%20AM.png)
+
 The Solution
 -----------
 
-Our Team is developing a Web application aimed at biologists that are currently generating a static graph to visualize the relationship between specific genes within a cell. The web application we are creating adds useful analysis features to the graph such as zooming in and out of critical sections, as well the ability to change the amount of gene data presented by collapsing branches of the gene graph. 
+Our Team is developing a Web application aimed at biologists that are currently generating a static graph to visualize the relationship between specific genes within a cell. The web application adds useful analysis features to the graph such as zooming in and out of critical sections, as well the ability to change the amount of gene data presented. Functionality is provided through software filters available to the user via standard web controls.
+
+The implementation takes advantage of current web visualization technologies D3 and SVG. The two technologies operate on the presentation layer of the application and allow a data driven approach to visualize research data upon page generation. The prototype base follows a standard 3 tier software architecture design for a webtool, HTML, SVG and D3 power the user interface, JavaScript drives the application logic and JSON comprises the data layer and integrates research data to the tool. The final product for the HealthHack event showcases one potential filter powered by D3.
 
 Application/Relevance
 -------
 
-The dynamic additions to the visualization of gene data, are hoped to improve the field experts to better process, understand and consequently present their research work to an academic audience promoting further progress in the field of gene research. 
+The dynamic additions to the visualization of gene data, are hoped to improve the field experts to better process, understand and consequently present their research work to an academic audience promoting further progress in the research field. 
 
 An additional feature to note is the standardization of data used for graph generation to allow an easy entry to the tool for researchers not familiar with the web application. 
 
