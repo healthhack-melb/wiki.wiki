@@ -25,7 +25,7 @@ Team Lead - [Leon-Gerard Vandenberg](http://www.linkedin.com/in/leongvandenberg/
 * [Rui Jui Chow](http://vetbook.org/wiki/index.php/Rui_Jie_Chow) at chow.ruijie@gmail.com (observer) 0402732695
 * [Partha Sarathi Gope](http://www.linkedin.com/pub/partha-sarathi-gope/65/921/785) at psgope@gmail.com (Molecular Biologist) 0470453874
 * [Duy Q. Vu](http://www.ms.unimelb.edu.au/~duyv/) at duy.q.vu@gmail.com) (R programmer, Statistician) 0431412544
-* [Perryn Fowler](http://au.linkedin.com/pub/perryn-fowler/0/473/120) perryn.fowler@gmail.com (Agile, Java, ReST, Progammer, ThoughtWorks) 0400438233
+* [Perryn Fowler](http://au.linkedin.com/pub/perryn-fowler/0/473/120) at perryn.fowler@gmail.com (Agile, Java, ReST, Progammer, ThoughtWorks) 0400438233
 
 Melville Diagnostics P/L	_Executive_		
 * CSO/CEO/Founder [Dr. Robyn A. Lyndley](http://au.linkedin.com/pub/robyn-a-lindley/8/677/b66/) at robyn@melvilleanalytics.com
