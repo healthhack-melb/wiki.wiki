@@ -7,7 +7,7 @@ Michael Walker, PhD student, MSB-group, Pathology, MDHS, Uni of Melbourne (walke
 
 Philip Goebel, Amateur Dev, Physiotherapist (philgoebel@gmail.com)
 
-John Kavadias, Solution Architect, Software Engineer, Distributed Computing, Machine Learning (john.kavadias@alumni.unimelb.edu.au) 
+John Kavadias, Solution Architect, Software Engineer, Distributed Computing (at scale), Machine Learning (johnkavadias@gmail.com) 
 
 The Problem
 ----------
