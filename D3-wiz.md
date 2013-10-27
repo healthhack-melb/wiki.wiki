@@ -75,8 +75,16 @@ Tech stack
 
 Tradeoffs/analysis
 -----
+**Things that the team loved:**
++ Completing main features, like zoom, pan and filtering.
++ Working on a project stress free
++ Learning D3 :-)
 
-What went well, what would you have done better?
+
+**Things we could have done better:**
++ Known the D3 technology from a programmers perspective.
++ Had a experience web application developer
+
 
 Future functionality
 --------
