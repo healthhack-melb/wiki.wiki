@@ -119,7 +119,7 @@ After team leader's presentation and a variety of team discussions some required
 
 The [Ensembl Perl API](http://asia.ensembl.org/info/docs/index.html) was a complete waste of coding and scripting time and machine setup to support Perl as the data retrieved was not quite structured as expected and some files could not be retrieved, ie their API returned NULL because Ensembl Assession ID from COSMIC were retired and did not match some Ensemble ID's so we reverted to COSMIC gene references via FTP. This was not a risk that we wanted to entertain over a weekend work effort
 
-Using MS C# and .NET was not our first choice but available resources were comfortable with this environment (for this early TST Test in a Test Harness or Lab Environment)
+Using MS C# and .NET was not our first choice but available resources were comfortable with this environment (for this early TST Test in a Test Harness or Lab Environment). Options including www Online Deliver would have Security Requirements for trust and patient confidentiality so local operation on a Lab PC is good fit at this time.
 
 Future functionality
 --------
