@@ -1,6 +1,6 @@
 ## Communicating Whole Exome Sequencing (WES) possibilities to the every day person
 
-## Team
+## Team - [team page with photos](http://healthhack.herokuapp.com/about)
 
 * Alison - Scientist, Product owner (Molecular Biologist & Genetics Doctor)
 
