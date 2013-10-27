@@ -50,7 +50,7 @@ To summarize the prototype can:
 Application/Relevance
 -------
 
-The dynamic additions to the visualization of gene data, are hoped to improve the field experts to better process, understand and consequently present their research work to an academic audience promoting further progress in the research field. 
+The dynamic additions to the visualization of gene data, are hoped to improve biologists to better present their research work, and to have greater control over what information is displayed. 
 
 An additional feature to note is the standardization of data used for graph generation to allow an easy entry to the tool for researchers not familiar with the web application. 
 
