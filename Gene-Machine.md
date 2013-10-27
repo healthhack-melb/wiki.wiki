@@ -32,7 +32,7 @@ An in-house targeted sequencing dataset was used.
 Links
 -----
 
-+ Link to [github repository](http://example.com)
++ Link to [github repository](https://github.com/andykitchen/health-hack)
 + Link to [running examples](http://example.com) where appropriate
 
 Tech stack
