@@ -30,7 +30,7 @@ Jarny, a cancer researcher at the Walter and Eliza Hall Institute, is having a p
 **Figure 1. Visually Complex Gene Graph**
 ![Image of Complex Gene Graph](https://raw.github.com/hqtan/healthhack2013/master/images/Screen%20Shot%202013-10-27%20at%2010.32.36%20AM.png)
 
-**Figure 2. Gene Relationships within hematlas, celltype (95)**
+**Figure 2. Gene Relationships with Interesting Clusters**
 ![Image of Genes Relationship within hematlas, celltype (95)  ](https://raw.github.com/hqtan/healthhack2013/master/images/Screen%20Shot%202013-10-27%20at%2010.33.08%20AM.png)
 
 The Solution
