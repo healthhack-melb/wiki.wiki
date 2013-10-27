@@ -83,7 +83,7 @@ Tradeoffs/analysis
 
 **Things we could have done better:**
 + Known the D3 technology from a programmers perspective.
-+ Had a experience web application developer
++ Had an experience web application developer.
 
 
 Future functionality
