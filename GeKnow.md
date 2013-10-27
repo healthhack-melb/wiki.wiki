@@ -17,7 +17,7 @@
 
 # The Problem
 
-Before commencing genetic testing patients need to decide whether or not to be informed of additional genetic predispositions discovered during their testing. For example, some people may not wish to know about a predisposition to any diseases which are not treatable for the foreseeable future. 
+Before commencing genetic testing (Whole Genome Exome), patients need to decide whether or not to be informed of additional genetic predispositions discovered during their testing. For example, some people may not wish to know about a predisposition to any diseases which are not treatable for the foreseeable future. 
 
 Often the choices are many, and a level of education is required. The purpose of this design is to aid the clinician in counselling and educating the patient. 
 
@@ -73,10 +73,34 @@ Provide a patient's view that collects/displays
 * further referrals
 * Email this to me/Print this.
 
+
 Application/Relevance
 -------
 
-Describe how your project is saving the world.
+GeKnow is an communication tool to facilitate the pre and post- test counselling sessions for individuals 
+
+undergoing whole exome genetic testing in a clinical Genetics service. It explains the possible benefits and 
+
+complication associated with an exome-focussed approach to enetic germline variations, This tool will be used 
+
+during the discussion with your genetic specialist (aka. geneticist). Your risks are influenced by a number of 
+
+factors including your gender, ethnicity, age and family history.
+
+The use of Whole exome sequencing (WES) will increases the probability that the underlying genetic variant 
+
+associated with your medical disorder is identified but can also identify variation which may or may not be 
+
+associated with the disorder and which will require further investigation. Additionally, this approach will identify 
+
+disease-causing genetic variants associated with diseases that the patient may not know they are at risk of 
+
+developing and may not be treatable.
+
+Geknow is aimed at empowering individual undergoing whole exome genetic testing make decisions concerning 
+
+their current and future health.
+
 
 Datasets
 -------
