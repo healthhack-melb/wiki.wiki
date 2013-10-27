@@ -1,11 +1,11 @@
 Team members
 -----
-### Problem Owner
+## Problem Owner
 **Jarny Choi**
 <br/>
 _Problem Owner Walter and Eliza Institute_
 
-### Product Development Team
+## Product Development Team
 + **Lewis Lee**
 _Team Spokespersnon, User Interface Developer_
 + **Tom Wilczynski**
