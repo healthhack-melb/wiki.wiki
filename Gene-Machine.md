@@ -22,7 +22,7 @@ The Solution
 After considering various alternatives, we settled on a web-based
 data-visualization tool.  The experimental data is fetched in
 JSON format from the server, displayed in SVG, and manipulated
-interactively via the `d3` framework.  Python is used for the
+interactively via the `d3` framework.  Python `flask` is used for the
 server-side data-wrangling into JSON.
 
 In its current form, the visualization tool displays for each
