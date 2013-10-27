@@ -43,6 +43,16 @@ Tech stack
 ------
 
 + Ruby
++ Meteor
++ D3
++ MongoDB
++ Handlebars
++ MiniMongo
++ Google Geocoding
++ PubMed
++ Javascript
++ GitHub
++ Dropbox
 + Leaflet JS library
 
 Tradeoffs/analysis
