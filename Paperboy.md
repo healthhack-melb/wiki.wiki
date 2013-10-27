@@ -9,7 +9,7 @@ Team name & bio
 + Lyndon Maydwell - coder extraordinaire
 + Fred Michna - GIS guru
 + Lilly Ryan - novice coder, idea bouncer
-+ Bronwyn Dixon -
++ Bronwyn Dixon - scientist
 
 
 The Problem
