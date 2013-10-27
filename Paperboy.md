@@ -26,11 +26,11 @@ We are aiming to enable researchers to plot academic paper search results on a h
 
 Application/Relevance
 -------
-Paperboy will allow researchers of all levels to quickly reach relevant search results when looking for academic papers via PubMed, and understand at a glance the different kinds of relationships that exist between research papers. The application also will also provide an avenue for potential students to find institutions or labs to join based on research output in a specific field that they are interested in. Senior researchers could also use this tool to identify potential collaborators or new research opportunities around the world. Taken together, we believe that Paperboy will eliminate the need for scrolling through hundreds of pages of mostly irrelevant results when attempting to find answers to a question. 
+Paperboy will allow researchers of all levels to quickly reach relevant search results when looking for academic papers via PubMed. At a glance, researchers will be able to understand the citation relationships between research papers that come out of institutions. The application also will also provide an avenue for potential students to find institutions or labs to join based on research output in a specific field that they are interested in. Senior researchers could also use this tool to identify potential collaborators or new research opportunities around the world. Taken together, we believe that Paperboy will eliminate the need for scrolling through hundreds of pages of mostly irrelevant results when attempting to explore specific areas of research interest. 
 
 Datasets
 -------
-At the moment we are working from cached PubMed search results for "Type I IFN dsRNA". We are funnelling these results through the Google Maps API to get more specific location data, and plotting this on a map using leaflet. All datasets can be found in the GitHub repo below.
+We are scraping PubMed search results. The test dataset is 'Type I interferon IFN dsRNA'. We are geocoding the institution of the first author of each paper through the Google Maps Geocoding API. We are creating lines to connect these papers on a map based on whether they cite one another. We are searching through the test dataset based on keywords in the title and abstract. All datasets can be found in the GitHub repo below.
 
 
 Links
@@ -42,8 +42,8 @@ Links
 Tech stack
 ------
 
-+ Tech X
-+ Tech Y
++ Ruby
++ Leaflet JS library
 
 Tradeoffs/analysis
 -----
@@ -53,4 +53,5 @@ What went well, what would you have done better?
 Future functionality
 --------
 
-What do you want to do next?
+- Live search of Pubmed.
+- Cluster view, Bubble view of key terms, Flagging retraction, Heatmap of density of papers.
