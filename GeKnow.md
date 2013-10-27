@@ -3,14 +3,16 @@
 ## Team
 
 * Alison - Scientist, Product owner (Molecular Biologist & Genetics Doctor)
-* Andrew - Analyst, PM (Balsamiq, JIRA, Confluence, Medicine)
+
+* Rachel - Developer (Node.js, D3)
+* Yin - Developer, Data visualisation (js, PHP, C++, D3)
 * Anna - UX
 * Jacinta - Developer, UI Designer (Perl, PHP, JS (JQuery))
+* Andrew - Analyst, PM (Balsamiq, JIRA, Confluence, Medicine)
+
 * Kathy - Developer, Designer, Analyst (PHP, js, D3, Photoshop, Illustrator)
 * Lawrence - Designer
 * Lucy - Data visualisation analyst (SQL, Qliqview)
-* Rachel - Developer (Node.js, D3)
-* Yin - Developer, Data visualisation (js, PHP, C++, D3)
 * Zaf - Developer, Data analyst (SQL, Android, js, Ruby)
 
 # The Problem
@@ -30,10 +32,10 @@ Provide a clinician view which provides:
 * family history extra notes (private)
 * ethnicity
 * Patient's base risk for:
-** medically actionable disease
-** medically unactionable disease
-** reproductive risk
-** predisposition increased risk
+* medically actionable disease
+* medically unactionable disease
+* reproductive risk
+* predisposition increased risk
 * and whether the patient wishes to know each of the above (binary).
 
 Provide a patient's view that collects/displays
@@ -44,10 +46,10 @@ Provide a patient's view that collects/displays
 * family history ( free text )
 * ethnicity
 * Patient's base risk for:
-** medically actionable disease
-** medically unactionable disease
-** reproductive risk
-** predisposition increased risk
+* medically actionable disease
+* medically unactionable disease
+* reproductive risk
+* predisposition increased risk
 * And whether the patient consents to find out each of the above.
 
 ## Desirable expansions
@@ -55,9 +57,9 @@ Provide a patient's view that collects/displays
 ### Pre-test
 * Links to resources/citations for population risks 
 * Broader consent options
-** want to know if risk is raised by more than x%
-** want to know if unactionable disease becomes actionable
-** want to know if clinical/research opportunities arise
+* want to know if risk is raised by more than x%
+* want to know if unactionable disease becomes actionable
+* want to know if clinical/research opportunities arise
 * improved family tree
 
 ### Post-test
