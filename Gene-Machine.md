@@ -35,8 +35,10 @@ An in-house targeted sequencing dataset was used.
 Links
 -----
 
-+ Link to [github repository](https://github.com/andykitchen/health-hack)
-+ Link to [running examples](http://example.com) where appropriate
++ [Our github repo](https://github.com/andykitchen/health-hack)
++ [A running example](http://health-hack.ljk.id.au/gene-machine/)
+  on fake data.
+  (Interim link -- might need to be updated.)  Requires Javascript.
 
 Tech stack
 ------
