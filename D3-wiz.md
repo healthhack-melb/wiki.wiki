@@ -9,7 +9,7 @@ Team members
 
 The Problem
 ----------
-Currently Biologists are generating vast amounts of data identifying the interactions of genes in a cell within a given context. A common representation of this data is to display the genes through a relationship graph consisting of genes represented as nodes and lines signifying an interaction relationship between the genes. 
+Currently Biologists are generating vast amounts of data identifying the interactions of genes in a cell within a given context. A common representation of this data is to display the genes through a relationship graph consisting of genes represented as nodes and lines signifying an interaction relationship between the genes. A common caveat encountered at academic presentations of these graphs is that they are often visually complex, containing too many nodes and connections to effectively convey relevant information to their target audience. 
 
 
 **Figure 1. Visually Complex Gene Graph**
