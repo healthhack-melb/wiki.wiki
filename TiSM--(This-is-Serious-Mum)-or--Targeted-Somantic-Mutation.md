@@ -29,9 +29,10 @@ Team Lead - [Leon-Gerard Vandenberg](http://www.linkedin.com/in/leongvandenberg/
 * [Rui Jui Chow](http://vetbook.org/wiki/index.php/Rui_Jie_Chow) at chow.ruijie@gmail.com (observer) 0402732695
 * Julie A. Klingsporn (observer/support)
 
-Melville Diagnostics P/L	_Executive_		
+**Melville Diagnostics P/L**
+_Executive_		
 * CSO/CEO/Founder [Dr. Robyn A. Lyndley](http://au.linkedin.com/pub/robyn-a-lindley/8/677/b66/) at robyn@melvilleanalytics.com
-* CFO [Remco Marcelis](http://au.linkedin.com/in/remcomarcelis) at remco@marcelis.com.au 0400474228
+* [vCFO](http://vCFO.com.au) [Remco Marcelis](http://au.linkedin.com/in/remcomarcelis) at remco@marcelis.com.au 0400474228
 
 The Problem
 ----------
