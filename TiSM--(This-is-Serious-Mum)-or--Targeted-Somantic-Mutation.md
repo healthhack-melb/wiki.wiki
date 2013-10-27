@@ -19,7 +19,7 @@ HealthHack Team (name & bio's & mobile)
 -----
 
 Team Lead - [Leon-Gerard Vandenberg](http://www.linkedin.com/in/leongvandenberg/) at leon.g.vandenberg@gmail.com   CXO -Silicon Valley experience 0421498731
--see http://about.me/LGVandenberg
+-see [http://bit.ly/LGVandenberg](http://bit.ly/LGVandenberg)
 
 * [Eric Akeemana](http://www.linkedin.com/pub/eric-akmeemana/0/981/275) at eakmeemana@gmail.com  (.NET,C#) 0412485848
 * [William Dahl](http://au.linkedin.com/pub/william-dahl/38/492/a6a) at william.a.dahl@gmail.com  (Excel, SQL Server, Testing) 0449500969
