@@ -1,7 +1,7 @@
 Team project template
 ============
 
-Our researcher friend [Dr. Robyn A. Lyndley](http://au.linkedin.com/pub/robyn-a-lindley/8/677/b66/) has a problem with automation of, having enter and manage patient records with mutation data and creating comparison frameworks within the TSM Test approach presented in her paper published in [Cancer Genetics Journal](http://www.cancergeneticsjournal.org/article/PIIS2210776213000690/abstract) Volume 206, Issue 6 , Pages 222-226, June 2013
+Our researcher friend [Dr. Robyn A. Lyndley](http://au.linkedin.com/pub/robyn-a-lindley/8/677/b66/) has a problem with automation of, having enter and manage patient records with cancer mutation data and then creating comparison frameworks within the TSM Test approach presented in her paper published in [Cancer Genetics Journal](http://www.cancergeneticsjournal.org/article/PIIS2210776213000690/abstract) Volume 206, Issue 6 , Pages 222-226, June 2013
 
 ***
 
@@ -20,8 +20,8 @@ HealthHack Team name & bio
 
 Team Lead - [Leon-Gerard Vandenberg](http://www.linkedin.com/in/leongvandenberg/) at leon.g.vandenberg@gmail.com   CXO -Silicon Valley experience -see http://about.me/LGVandenberg
 
-* eakmeemana@gmail.com   Eric Akeemana  (.NET, ...
-* william.a.dahl@gmail.com   William Dahl (Excel, SQL Server, Testing)
+* eakmeemana@gmail.com   [Eric Akeemana](http://http://www.linkedin.com/pub/eric-akmeemana/0/981/275)  (.NET,C#) m 0412485848
+* william.a.dahl@gmail.com   [William Dahl](http://au.linkedin.com/pub/william-dahl/38/492/a6a) (Excel, SQL Server, Testing)
 * chow.ruijie@gmail.com   RJ Chow (...)
 * psgope@gmail.com   Partha Sarathi Gope (Molecular Biologist)
 * duy.q.vu@gmail.com   Duy Vu (R...
