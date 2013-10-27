@@ -15,7 +15,7 @@ Cancer Genetics 1 June 2013 (volume 206 issue 6 Pages 222-226 DOI: 10.1016/j.can
 
 
 
-HealthHack Team name & bio
+HealthHack Team (name & bio's & mobile)
 -----
 
 Team Lead - [Leon-Gerard Vandenberg](http://www.linkedin.com/in/leongvandenberg/) at leon.g.vandenberg@gmail.com   CXO -Silicon Valley experience -see http://about.me/LGVandenberg
@@ -35,7 +35,9 @@ The Problem
 ----------
 
 TSM Test has been presented in her paper and validated by [Dr. Robyn A. Lyndley (http://au.linkedin.com/pub/robyn-a-lindley/8/677/b66/)
-The veracity of the TSM test is directly verified by several large databases of cancer patient mutations (e.g. [Sanger Welcome Trust COSMIC database](http://cancer.sanger.ac.uk/cancergenome/projects/cosmic/) in the UK, and [WHO’s IARC database of TP53 gene mutations](http://p53.iarc.fr/) in France. Robyn's research has relied on these sources to validate the test, and publish the results in Cancer Genetics Journal. Each mutagenic protein included in the test are revealed in the priority publication. The technical veracity of the methods used is revealed in the research database used by Dr. Lyndley, and published online as supplementary material in an Excel file. All source cancer mutation data are publicly available in the WHO’s IARC database. 
+The veracity of the TSM test is directly verified by several large databases of cancer patient mutations (e.g. [Sanger Welcome Trust COSMIC database](http://cancer.sanger.ac.uk/cancergenome/projects/cosmic/) in the UK, and [WHO’s IARC database of TP53 gene mutations](http://p53.iarc.fr/) in France. Robyn's research has relied on these sources to validate the test, and publish the results in Cancer Genetics Journal. 
+
+Each mutagenic protein included in the test are revealed in the priority publication. The technical veracity of the methods used is revealed in the research database used by Dr. Lyndley, and published online as supplementary material in an Excel file. All source cancer mutation data are publicly available in the WHO’s IARC database. 
 
 In the future presentations to industry and researchers it is extremely wasteful to have Robyn and others have to perform these manual time consuming data wrangling steps in order to pre-format genomic data and make ready the necessary files, gene references and codon analysis to perform a TSM Test on various patient or sample data.
 
@@ -48,9 +50,9 @@ Criteria for success for solution was to achieve MVP status (with minimal testin
 
 1. Open API and Source Code for dealing with COSMIC Gene and Mutation CSV Files
 
-2. Source Code and methods to re-structure Codon information around the Mutation point using industry standard Ensembl format
+2. Source Code and methods to re-structure Codon information around the Mutation point using industry standard[Ensembl](http://ensembl.org) format
 
-3. TST Test Tabulation and Statistics result using R
+3. TST Test Tabulation and Statistics result using [R](http://www.r-project.org/)
 
 
 Application/Relevance
@@ -104,7 +106,7 @@ Retrieving CSV files from COSMIC went relatively well after we understood Ensemb
 
 After team leader's presentation and a variety of team discussions some required required cross pollination, we were underway. Further, after some Q&A with Robyn the basic requirements for codon manipulations and analysis were basically understood. We are not researchers so interpretation of results were not our job we just need to valid Robyn's test subject data and seek out same expected results.
 
-The COSMIC Perl API was a complete waste of coding and scripting time and machine setup to support Perl as the data retrieved was not quite structured as expected and some files could not be retrieved
+The [Ensembl Perl API](http://asia.ensembl.org/info/docs/index.html) was a complete waste of coding and scripting time and machine setup to support Perl as the data retrieved was not quite structured as expected and some files could not be retrieved, ie their API returned NULL because Ensembl Assession ID from COSMIC were retired and did not match some Ensemble ID's so we reverted to COSMIC gene references via FTP. This was not a risk that we wanted to entertain over a weekend work effort
 
 Using MS C# and .NET was not our first choice but available resources were comfortable with this environment (for this early TST Test in a Test Harness or Lab Environment)
 
@@ -113,4 +115,4 @@ Future functionality
 
 What really want to do next is finalise MVP for TSM Test process with a more flushed out User Interface and to provide an API library so that other integrations with hospital or researcher's patient data can be streamlined. 
 
-This will provide Robyn and researchers with support required for ongoing efficacy trials. The Patient data can then be streamlined and that TSM Test can also start to be used by more novice clinicians.
+This will provide Robyn, our researchers and external researchers with support required for ongoing efficacy trials. The Patient data can then be streamlined and that TSM Test can also start to be used by more novice clinicians.
