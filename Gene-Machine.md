@@ -59,7 +59,7 @@ Tech stack
 
 d3 - [http://d3js.org/](http://d3js.org/), Javascript visualization framework
 
-Python
+flask - [http://flask.pocoo.org/](http://flask.pocoo.org/) Python microframework
 
 Tradeoffs/analysis
 -----
