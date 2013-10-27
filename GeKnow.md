@@ -84,7 +84,6 @@ Datasets
 
 Links
 -----
-+ Web @ www.brisk.org.au (subject to change)
 + App @ http://healthhack.herokuapp.com/
 + Git @ https://github.com/rkstedman/healthhack
 + Wiki ... you're here! (https://github.com/healthhack-melb/wiki/wiki/GeKnow)
@@ -103,7 +102,19 @@ What went well, what would you have done better?
 Future functionality
 --------
 
-What do you want to do next?
+* Links to resources/citations for population risks 
+* Broader consent options
+* want to know if risk is raised by more than x%
+* want to know if unactionable disease becomes actionable
+* want to know if clinical/research opportunities arise
+* improved family tree
+
+### Post-test
+* Post-test views, which include the patient's actual risks based on test results
+* Links to resources/citations (such as OMIN) for both population risks and actual results
+* checklist of where to go from here
+* further referrals
+* Email this to me/Print this.
 
 
 Day 1 Pics
