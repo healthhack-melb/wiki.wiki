@@ -38,7 +38,14 @@ The Solution
 
 Our Team is developing a Web application aimed at biologists that are currently generating a static graph to visualize the relationship between specific genes within a cell. The web application adds useful analysis features to the graph such as zooming in and out of critical sections, as well the ability to change the amount of gene data presented. Functionality is provided through software filters available to the user via standard web controls.
 
-The implementation takes advantage of current web visualization technologies D3 and SVG. The two technologies operate on the presentation layer of the application and allow a data driven approach to visualize research data upon page generation. The prototype base follows a standard 3 tier software architecture design for a webtool, HTML, SVG and D3 power the user interface, JavaScript drives the application logic and JSON comprises the data layer and integrates research data to the tool. The final product for the HealthHack event showcases one potential filter powered by D3.
+The implementation takes advantage of current web visualization technologies D3 and SVG. The two technologies operate on the presentation layer of the application and allow a data driven approach to visualize research data. The tool prototype follows a standard 3 tier software architecture design, HTML, SVG and D3 power the user interface, JavaScript drives the application logic and JSON comprises the data layer and integrates research data to the tool. The final product for the HealthHack event showcases one potential filter powered by D3.
+
+To summarize the prototype can:
+* Load a data set into the web tool.
+* Generate a graph of genes and how they relate to each other.
+* Pan and Zoom around the graph
+* Filter out unneeded genes from the graph
+
 
 Application/Relevance
 -------
