@@ -27,7 +27,7 @@ server-side data-wrangling into JSON.
 
 In its current form, the visualization tool displays for each
 gene, a scatterplot of reads for each sample.  This view can be
-scrolled, zoomed, and sorted.  Individual samples can be picked
+scrolled, zoomed, scaled and sorted.  Individual samples can be picked
 out and highlighted.  Users can readily see which probes or
 samples are behaving badly.
 
