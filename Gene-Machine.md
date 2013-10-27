@@ -31,6 +31,18 @@ scrolled, zoomed, scaled and sorted.  Individual samples can be picked
 out and highlighted.  Users can readily see which probes or
 samples are behaving badly.
 
+**MVP Criteria:**
+
+1. Visualisation/Effective representation of the data
+      * Meaningful information can be derived
+      * Aesthetically pleasing 
+2. Interactivity 
+      * Ability to zoom and scroll
+      * Ability to sort 
+      * Filter on specified criteria 
+      * Ability to select individual samples
+
+
 Application/Relevance
 -------
 
@@ -71,3 +83,14 @@ and how much server-side.
 
 Future functionality
 --------
+1.  Additional, more detailed views for individual genes, with:
+	* Individual sample, multi-sample and aggregate view capabilities
+	* Genome location
+	* Dynamic summary stats e.g. quartiles
+2. Simultaneously view >=2 subgroups e.g. cases vs controls
+3. Ability to switch between views/data levels
+4. Links out to existing tools – e.g. IGV to visualise raw data
+5. Export data summaries
+6. Export graphics (jpg, png, pdf etc.)
+7. Save analyses as session/project
+8. Expand to other data types
