@@ -64,7 +64,7 @@ Scraping rather than PubMed API.
 
 Future functionality
 --------
-
+Note: Due to wide applicability of 'literature search' across disciplines. This project would benefit from going to other hack events.
 
 - Live API of Pubmed.
 - Cluster view, Bubble view of key terms, Flagging retraction, Heatmap of density of papers.
