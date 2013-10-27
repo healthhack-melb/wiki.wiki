@@ -44,7 +44,7 @@ In the future presentations to industry and researchers it is extremely wasteful
 The Solution
 -----------
 
-The TiSIM team devised a quick hosted solution for Robyn and others which uses a combination of file handling & string manipulation routines to manage and pre-process, error check, then manipulate CSV Files downloaded directly from COSMIC database and add Codon data from retrieved cDNA structures (per Gene) also from [COSMIC - Catalog of Somantic Mutations in Cancer](http://cancer.sanger.ac.uk/cancergenome/projects/cosmic/) using FTP service from COSMIC
+The TiSM team devised a quick hosted solution for Robyn and others which uses a combination of file handling & string manipulation routines to manage and pre-process, error check, then manipulate CSV Files downloaded directly from COSMIC database and add Codon data from retrieved cDNA structures (per Gene) also from [COSMIC - Catalog of Somantic Mutations in Cancer](http://cancer.sanger.ac.uk/cancergenome/projects/cosmic/) using FTP service from COSMIC
 
 Criteria for success for solution was to achieve MVP status (with minimal testing) over HealthHack Weekend with following deliverables:
 
@@ -90,7 +90,7 @@ We expect developers & researchers downloading and using TSM API & source code w
 Links
 -----
 
-+ Link to [TiSIM github repository](https://github.com/perryn/tism)
++ Link to [TiSM github repository](https://github.com/perryn/tism)
 + Link to [running TSM Report examples](http://example.com) where appropriate
 
 Tech stack
