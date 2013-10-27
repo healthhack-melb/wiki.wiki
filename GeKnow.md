@@ -17,7 +17,7 @@
 
 # The Problem
 
-Before commencing genetic testing (Whole Genome Exome), patients need to decide whether or not to be informed of additional genetic predispositions discovered during their testing. For example, some people may not wish to know about a predisposition to any diseases which are not treatable for the foreseeable future. 
+Before commencing genetic testing ([Whole Exome Sequencing](http://en.wikipedia.org/wiki/Exome_sequencing)), patients need to decide whether or not to be informed of additional genetic predispositions discovered during their testing. For example, some people may not wish to know about a predisposition to any diseases which are not treatable for the foreseeable future. 
 
 Often the choices are many, and a level of education is required. The purpose of this design is to aid the clinician in counselling and educating the patient. 
 
