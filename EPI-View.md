@@ -47,7 +47,9 @@ Tech stack
 
 We used various R libraries (RCircos)
 
-Shiny to interact with R
+Shiny to interact with R via web page
+
+D3.js to enhance Shiny generated web page for dynamic and interactive visualisation
 
 Future functionality
 --------
