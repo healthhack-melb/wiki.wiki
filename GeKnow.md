@@ -65,6 +65,7 @@ Provide a patient's view that collects/displays
 * want to know if unactionable disease becomes actionable
 * want to know if clinical/research opportunities arise
 * improved family tree
+* Authentication and authorisation
 
 ### Post-test
 * Post-test views, which include the patient's actual risks based on test results
@@ -72,7 +73,7 @@ Provide a patient's view that collects/displays
 * checklist of where to go from here
 * further referrals
 * Email this to me/Print this.
-
+* Authentication and authorisation
 
 Application/Relevance
 -------
