@@ -11,7 +11,10 @@ Team Members
 The Problem
 ----------
 
-Create a quality control tool for genetic tests. 
+**A lack of tools that allow researchers to easily and effectively assess their experimental data.**
+
+Targeted genetic screening enables the detection of changes (mutations) in selected regions from an individual’s DNA sample. New and rapidly evolving technologies are revolutionizing this area enabling massive scaling up of genetic testing. New tests are being released on a regular basis and the speed with which the field moves often makes it difficult to know how robust a test is. Samples may also perform differently on these tests, some performing worse than others either across the entire test or just for certain genomic regions. Knowing what data can be trusted and what is bad or unreliable is of critical importance. Our tool aims to help medical researchers quickly and easily assess the performance of both tests and samples. 
+
 
 The Solution
 -----------
@@ -21,7 +24,7 @@ Describe your solution.
 Application/Relevance
 -------
 
-Describe how your project is saving the world.
+The new generation of DNA sequencing technologies is transforming medical research and has the potential to produce a paradigm shift in healthcare. Translation of current and newly emerging medical knowledge into reliable predictive and diagnostic clinical tests could shift society to a more preventative model of health management thereby improving the efficacy of spending of health funds. For genetic testing this translational capacity is largely determined at the basic medical research level in the discovery of disease causing genes and the development of genetic tests, both of which are heavily dependent on the quality of the data. The development of a quality assessment tool that can be applied by medical researchers to a range of data types to rapidly identify anomalies and problems, will greatly expedite the refinement of clinical tests. Effective tools of this nature will allow researchers to focus more of their time on the important biological questions, thereby increasing the cost-effectiveness of our research spending and ensure a higher quality of scientific findings being released into the public domain.
 
 Datasets
 -------
