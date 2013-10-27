@@ -34,16 +34,16 @@ Melville Diagnostics P/L	_Executive_
 The Problem
 ----------
 
-TSM Test has been presented in her paper and validated by Dr. Lyndley. However, this was all manually derived by her dealing with Genomic Data available from COSMIC and entered into Excel and manually performing various tabulations, codon manipulations and performing statistical tests on condon. 
+TSM Test has been presented in her paper and validated by Dr. Lyndley and has been peer reviewed. However, this information presented was all manually derived by Robyn dealing with Genomic Data available from COSMIC and entered into Excel and manually performing various tabulations, codon manipulations and performing statistical tests on condon. 
 
-In the future presentations to industry and researchers it is extremely wasteful to have Robyn and others have to perform these manual steps in order to pre-format then perform a TSM Test on patient or sample data.
+In the future presentations to industry and researchers it is extremely wasteful to have Robyn and others have to perform these manual steps in order to pre-format genomic data and make ready the necessary files and codon analysis to perform a TSM Test on various patient or sample data.
 
 The Solution
 -----------
 
-The TiSIM team devised a quick solution for Robyn uses a combination of file handling & string manipulation routines to manage and pre-process, error check, then manipulate CSV Files downloaded directly from COSMIC database and add Codon data from retrieved cDNA structures (per Gene) also from [COSMIC - Catalog of Somantic Mutations in Cancer](http://cancer.sanger.ac.uk/cancergenome/projects/cosmic/) using FTP service from COSMIC
+The TiSIM team devised a quick hosted solution for Robyn and others which uses a combination of file handling & string manipulation routines to manage and pre-process, error check, then manipulate CSV Files downloaded directly from COSMIC database and add Codon data from retrieved cDNA structures (per Gene) also from [COSMIC - Catalog of Somantic Mutations in Cancer](http://cancer.sanger.ac.uk/cancergenome/projects/cosmic/) using FTP service from COSMIC
 
-Criteria for success for solution was to achieve MVP status with minimal testing over HealthHack Weekend with following deliverables:
+Criteria for success for solution was to achieve MVP status (with minimal testing) over HealthHack Weekend with following deliverables:
 
 1. Open API and Source Code for dealing with COSMIC Gene and Mutation CSV Files
 
@@ -58,7 +58,9 @@ Melville Diagnostic's TSM Test identifies the protein source of mutations using 
 
 Targeted Somatic Mutation (TSM) test as per  [Cancer Genetics Journal](http://www.cancergeneticsjournal.org/article/PIIS2210776213000690/abstract)
 
-TSM Test is a Inventive & Novel genetic algorithm to discover and expose mutation data and DNA sequence(s) to identify the proteins that are the likely cause of the mutations which result in High level of specificity for all cancer tissue types for industry clinicians, pathologist, gene therapist, oncologist, etc. 4 Patents are pending for this test.
+TSM Test is a Inventive & Novel genetic algorithm to discover and expose mutation data and DNA sequence(s) to identify the proteins that are the likely cause of the mutations which result in High level of specificity for all cancer tissue types for industry clinicians, pathologist, gene therapist, oncologist, etc. 
+
+4 Patents are pending for the suite of TSM tests and these are owned by Melville Diagnostics P/L who are seeking partnerships/licensing & commercialisation funding
 
 Datasets
 -------
@@ -88,15 +90,20 @@ Links
 Tech stack
 ------
 
-+ Tech X
-+ Tech Y
++ MS Visual Studio / .NET
++ R, Shiny
 
 Tradeoffs/analysis
 -----
 
-What went well, what would you have done better?
+Retrieving CSV files from COSMIC went relatively well after we understood Ensembl formats and cDNA
+After team leader's presentation and a variety of team discussions the required cross pollination we were underway. After some Q&A with Robyn the basic requirements for codon manipulations and analysis were basically understood. Interpretation of results were not our job.
+
+The COSMIC Perl API was a complete waste of coding and scripting time and machine setup to support Perl as the data retrieved was not quite structured as expected and some files could not be retrieved
+
+Using MS C# and .NET was not our first choice but available resources were comfortable with this environment (for this early TST Test in a Test Harness or Lab Environment)
 
 Future functionality
 --------
 
-What we want to do next is finalise MVP for TST Test so that patient efficacy trials can be streamlined and that TSM Test can start to be used by 
+What we want to do next is finalise MVP for TST Test with User Interface and provide API library so that other integrations with researcher's patient data - and ongoing efficacy trials can be streamlined and that TSM Test can start to be used by more novice clinicians.
