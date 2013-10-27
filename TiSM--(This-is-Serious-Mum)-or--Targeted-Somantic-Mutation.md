@@ -47,7 +47,7 @@ In the future presentations to industry and researchers it is extremely wasteful
 The Solution
 -----------
 
-The TiSM team devised a quick hosted solution for Robyn and others which uses a combination of file handling & string manipulation routines to manage and pre-process, error check, then manipulate CSV Files downloaded directly from COSMIC database and add Codon data from retrieved cDNA structures (per Gene) also from [COSMIC - Catalog of Somantic Mutations in Cancer](http://cancer.sanger.ac.uk/cancergenome/projects/cosmic/) using FTP service from COSMIC
+The TiSM team devised a quick partially hosted solution for Robyn and others which uses a combination of file handling & string manipulation routines to manage and pre-process, error check, then manipulate CSV Files downloaded directly from COSMIC database and add codon data from retrieved cDNA structures (per Gene) also from [COSMIC - Catalog of Somantic Mutations in Cancer](http://cancer.sanger.ac.uk/cancergenome/projects/cosmic/) using the FTP service from COSMIC
 
 Criteria for success for solution was to achieve MVP status (with minimal testing) over HealthHack Weekend with following deliverables:
 
@@ -65,7 +65,7 @@ Melville Diagnostic's TSM Test identifies the protein source of mutations using 
 Targeted Somatic Mutation (TSM) test as per  [Cancer Genetics Journal](http://www.cancergeneticsjournal.org/article/PIIS2210776213000690/abstract)
 
 **TSM Test provides Early diagnosis → PREVENTION OR TREATMENT before symptoms become evident**
-Provides people with suspect breast, colon, cervical or other tissue samples or undiagnosed illness with an indication as to whether or not rogue AID/APOBEC deaminase processes are actively causing mutations, to enable them to receive more targeted treatment and possibly avoid more invasive procedures or surgery. The test will identify which proteins are actively causing mutations to be generated
+Provides people with suspect breast, colon, cervical or other tissue samples or undiagnosed illness with an indication as to whether or not rogue AID/APOBEC deaminase processes are actively causing mutations, to enable them to receive more targeted treatment and possibly avoid more invasive procedures or surgery. The test will identify which proteins are actively causing mutations to be generated.
 
 Alternative genetic tests that rely on SNPs (single nucleotide polymorphisms) can only indicate cancer pre-disposition. Cytology tests are almost always used to diagnose cancer, with many results ‘uncertain’. These tests are only used once mutations generated result in abnormal cell growth.
 
@@ -108,7 +108,7 @@ Tech stack
 ------
 
 + MS Visual Studio / .NET
-+ R, Shiny
++ R, RStudio Shiny
 
 Tradeoffs/analysis
 -----
