@@ -64,7 +64,12 @@ flask - [http://flask.pocoo.org/](http://flask.pocoo.org/) Python microframework
 Tradeoffs/analysis
 -----
 
-
+We faced two main tradeoffs: one on the visualization side, the
+other on the processing side.  On the visualization side, we
+want to provide the user with a global view of the data, while
+allowing focussing on details.  On the processing side, there's
+the tradeoff of how much to process client-side in the browser
+and how much server-side.
 
 Future functionality
 --------
