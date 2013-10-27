@@ -51,7 +51,7 @@ Links
 + [A running example](http://health-hack.ljk.id.au/gene-machine/)
   on dummy data.
   (Interim link -- might need to be updated.)  Requires
-  Javascript.  Currently seems to work only in Google Chrome.
+  Javascript.
   
 
 Tech stack
