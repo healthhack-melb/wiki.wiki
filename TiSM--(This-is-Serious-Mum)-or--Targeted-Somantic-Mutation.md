@@ -50,9 +50,9 @@ Criteria for success for solution was to achieve MVP status (with minimal testin
 
 1. Open API and Source Code for dealing with COSMIC Gene and Mutation CSV Files
 
-2. Source Code and methods to re-structure Codon information around the Mutation point using industry standard[Ensembl](http://ensembl.org) format
+2. Source Code and methods to re-structure Codon information around the Mutation point using industry standard [Ensembl](http://ensembl.org) format
 
-3. TST Test Tabulation and Statistics result using [R](http://www.r-project.org/)
+3. TSM Test Tabulation and Statistics result page hosted by using [R](http://www.r-project.org/) and [RStudio - Shiny](http://www.rstudio.com/shiny/‎)
 
 
 Application/Relevance
@@ -61,9 +61,9 @@ Melville Diagnostic's TSM Test identifies the protein source of mutations using 
 
 Targeted Somatic Mutation (TSM) test as per  [Cancer Genetics Journal](http://www.cancergeneticsjournal.org/article/PIIS2210776213000690/abstract)
 
-TSM Test is a Inventive & Novel genetic algorithm to discover and expose mutation data and DNA sequence(s) to identify the proteins that are the likely cause of the mutations which result in High level of specificity for all cancer tissue types for industry clinicians, pathologist, gene therapist, oncologist, etc. 
+TSM Test is a inventive & novel genetic algorithm to discover and expose mutation data and DNA sequence(s) to identify the proteins that are the likely cause of the mutations which result in High level of specificity for all cancer tissue types for industry clinicians, pathologist, gene therapist, oncologist, etc. 
 
-4 Patents are pending for the suite of TSM tests and these are owned by Melville Diagnostics P/L who are seeking partnerships/licensing & commercialisation funding
+4 Patents are pending for the suite of TSM tests and these applications (pending) are owned by Melville Diagnostics P/L. Melville Diagnostics executive are seeking partnerships/licensing & commercialisation funding.
 
 Datasets
 -------
