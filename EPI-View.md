@@ -24,7 +24,7 @@ So what controls whether a gene is turned on or off? We know this is influenced 
 The Solution
 -----------
 
-A web application that biologists can load genome data files to visualise.
+An application that biologists can use to load genome data files to visualise the entire genome in a Circos plot.
 
 Application/Relevance
 -------
@@ -45,9 +45,15 @@ Tech stack
 ------
 
 We used various R libraries (RCircos)
-Shiny
+
+Shiny to interact with R
 
 Future functionality
 --------
 
-Ability to upload multiple samples
+Ability to upload multiple samples.
+Ability to zoom in on data from a particular gene in a separate panel
+Ability to show multiple plots in the one panel
+Handling of more compact file types to speed up data import
+Sliding scale to determine window size
+Choice of colour scales
