@@ -7,7 +7,7 @@ Our researcher friend [Dr. Robyn A. Lyndley](http://au.linkedin.com/pub/robyn-a-
 
 **The importance of codon context for understanding the Ig-like somatic hypermutation strand-biased patterns in TP53 mutations in breast cancer**
 
-Robyn A. Lindley
+Dr. Robyn A. Lindley
 
 Cancer Genetics 1 June 2013 (volume 206 issue 6 Pages 222-226 DOI: 10.1016/j.cancergen.2013.05.016) 
 
@@ -34,9 +34,10 @@ Melville Diagnostics P/L	_Executive_
 The Problem
 ----------
 
-TSM Test has been presented in her paper and validated by Dr. Lyndley and has been peer reviewed. However, this information presented was all manually derived by Robyn dealing with Genomic Data available from COSMIC and entered into Excel and manually performing various tabulations, codon manipulations and performing statistical tests on condon. 
+TSM Test has been presented in her paper and validated by [Dr. Robyn A. Lyndley (http://au.linkedin.com/pub/robyn-a-lindley/8/677/b66/)
+The veracity of the TSM test is directly verified by several large databases of cancer patient mutations (e.g. Sanger Welcome Trust COSMIC database in the UK, and WHO’s IARC database of TP53 gene mutations in France. The Applicant has relied on these sources to validate the test, and publish the results in a high level peer reviewed journal. The database structure, the method of determining the source of a mutation using some known motifs for each mutagenic protein included in the test are revealed in the priority publication. The technical veracity of the methods used is revealed in the research database used by the applicant, and now published online as supplementary material. All source cancer mutation data are publicly available in the WHO’s IARC database. 
 
-In the future presentations to industry and researchers it is extremely wasteful to have Robyn and others have to perform these manual steps in order to pre-format genomic data and make ready the necessary files and codon analysis to perform a TSM Test on various patient or sample data.
+In the future presentations to industry and researchers it is extremely wasteful to have Robyn and others have to perform these manual data wrangling steps in order to pre-format genomic data and make ready the necessary files and codon analysis to perform a TSM Test on various patient or sample data.
 
 The Solution
 -----------
