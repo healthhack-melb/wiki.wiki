@@ -15,18 +15,18 @@
 
 # The Problem
 
-Create a tool which assists a client to determine what their base risk for genetic issues from a full genetic test.
+Create a tool which assists a client to determine what their base risk is for genetic health problems from a full genetic test. 
 
 ## MVP requirements
 
-Take population risk from health website plus the following inputs:
+Take the population risk from a validated data source such as research journals plus the following client supplied inputs:
 
 * gender
 * year of birth
 * family history ( initially free text )
 * ethnicity
 
-Ideal scenario for family history: users can build a family tree listing all family members (grandparents, aunts, uncles, cousins, children and immediate family) who were diagnosed with breast cancer before the age of 55 or ovarian cancer before the age of 60.
+Ideal scenario for family history: users can build a family tree listing all family members (grandparents, aunts, uncles, cousins, children and immediate family) who were diagnosed with genetically based conditions. 
 
 ## Initial text
 
