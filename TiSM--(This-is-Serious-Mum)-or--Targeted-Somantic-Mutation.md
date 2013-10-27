@@ -81,11 +81,13 @@ COSMIC Data sharing policies will only be sustainable if researchers and users o
 * respecting rights to first publication and to acknowledgement
 * sharing, in turn, resulting data and analysis with the research community
 
+We expect developers downloading this code will respect the same data sharing policies
+
 Links
 -----
 
 + Link to [TiSIM github repository](https://github.com/perryn/tism)
-+ Link to [running examples](http://example.com) where appropriate
++ Link to [running TSM Report examples](http://example.com) where appropriate
 
 Tech stack
 ------
@@ -96,8 +98,9 @@ Tech stack
 Tradeoffs/analysis
 -----
 
-Retrieving CSV files from COSMIC went relatively well after we understood Ensembl formats and cDNA
-After team leader's presentation and a variety of team discussions the required cross pollination we were underway. After some Q&A with Robyn the basic requirements for codon manipulations and analysis were basically understood. Interpretation of results were not our job.
+Retrieving CSV files from COSMIC went relatively well after we understood Ensembl formats and cDNA.
+
+After team leader's presentation and a variety of team discussions some required required cross pollination, we were underway. Further, after some Q&A with Robyn the basic requirements for codon manipulations and analysis were basically understood. We are not researchers so interpretation of results were not our job we just need to valid Robyn's test subject data and seek out same expected results.
 
 The COSMIC Perl API was a complete waste of coding and scripting time and machine setup to support Perl as the data retrieved was not quite structured as expected and some files could not be retrieved
 
@@ -106,4 +109,6 @@ Using MS C# and .NET was not our first choice but available resources were comfo
 Future functionality
 --------
 
-What we want to do next is finalise MVP for TST Test with User Interface and provide API library so that other integrations with researcher's patient data - and ongoing efficacy trials can be streamlined and that TSM Test can start to be used by more novice clinicians.
+What really want to do next is finalise MVP for TSM Test process with a more flushed out User Interface and to provide an API library so that other integrations with hospital or researcher's patient data can be streamlined. 
+
+This will provide Robyn and researchers with support required for ongoing efficacy trials. The Patient data can then be streamlined and that TSM Test can also start to be used by more novice clinicians.
