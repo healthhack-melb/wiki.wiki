@@ -1,10 +1,15 @@
 Team members
 -----
-+ Scientist: Jarny Choi - ...
-+ Lewis Lee - problem definition, solution design, communication & presentation
-+ Tom Wilczynski - Bioinformatics, Dev and Design
-+ Han-Qing Tan - Sysadmin, and other bits and bobs...
-+ Sean Fleming - .Net, SQL Server, XSLT/XPATH, build and deployment automation
++ **Jarny Choi**
+_Problem Owner, Walter and Eliza Institute_
++ **Lewis Lee**
+_Team Spokespersnon, User Interface Developer_
++ **Tom Wilczynski**
+_High Level Design_
++ **Han-Qing Tan**
+_Logical Layer Developer_ 
++ **Sean Fleming**
+_Data Developer, _
 
 
 The Problem
