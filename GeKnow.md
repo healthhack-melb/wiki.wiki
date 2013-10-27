@@ -34,10 +34,11 @@ Ideal scenario for family history: users can build a family tree listing all fam
 
 GeKnow explains the possible results of genetic testing (WES).  This discussion will take about 45 minutes with your genetic specialist. Your risks are influenced by a number of factors including your ethnicity, age and family history.
 
-A full whole exome sequencing (WES) may show a genetic component to your disease, but it is possible that no result will be found.  Because this test examines the full exome, it is also possible that predispositions to other diseases may also be found.
+A full whole exome sequencing (WES) may show a genetic component to your disease, but it is possible that no result will be found.  Because this test examines the full exome, it is also possible that predispositions to other diseases may also be found. This is referred to as an unsolicited or incidental finding. 
 
 * Data usage (retention)
 
+The data entered into GeKnow will be retained in a non-identifying way to assist with further research. 
 
 
 * Possible results
@@ -45,7 +46,6 @@ A full whole exome sequencing (WES) may show a genetic component to your disease
 The Solution
 -----------
 
-Describe your solution.
 
 Application/Relevance
 -------
