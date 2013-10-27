@@ -52,8 +52,13 @@ Future functionality
 --------
 
 Ability to upload multiple samples.
+
 Ability to zoom in on data from a particular gene in a separate panel
+
 Ability to show multiple plots in the one panel
+
 Handling of more compact file types to speed up data import
+
 Sliding scale to determine window size
+
 Choice of colour scales
