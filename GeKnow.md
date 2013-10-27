@@ -17,35 +17,55 @@
 
 Create a tool which assists a client to determine what their base risk is for genetic health problems from a full genetic test. 
 
-## MVP requirements
+# The Solution
 
-Take the population risk from a validated data source such as research journals plus the following client supplied inputs:
+Provide a clinician view which provides:
 
-* gender
-* year of birth
-* family history ( initially free text )
+* Patient name
+* diagnosis
+* diagnosis extra notes (private)
+* date of birth/year of birth
+* client id
+* family history 
+* family history extra notes (private)
 * ethnicity
+* Patient's base risk for:
+** medically actionable disease
+** medically unactionable disease
+** reproductive risk
+** predisposition increased risk
+* and whether the patient wishes to know each of the above (binary).
 
-Ideal scenario for family history: users can build a family tree listing all family members (grandparents, aunts, uncles, cousins, children and immediate family) who were diagnosed with genetically based conditions. 
+Provide a patient's view that collects/displays
 
-## Initial text
+* Patient name
+* diagnosis
+* date of birth/year of birth
+* family history ( free text )
+* ethnicity
+* Patient's base risk for:
+** medically actionable disease
+** medically unactionable disease
+** reproductive risk
+** predisposition increased risk
+* And whether the patient consents to find out each of the above.
 
-### Purpose
+## Desirable expansions
 
-GeKnow explains the possible results of genetic testing (WES).  This discussion will take about 45 minutes with your genetic specialist. Your risks are influenced by a number of factors including your ethnicity, age and family history.
+### Pre-test
+* Links to resources/citations for population risks 
+* Broader consent options
+** want to know if risk is raised by more than x%
+** want to know if unactionable disease becomes actionable
+** want to know if clinical/research opportunities arise
+* improved family tree
 
-A full whole exome sequencing (WES) may show a genetic component to your disease, but it is possible that no result will be found.  Because this test examines the full exome, it is also possible that predispositions to other diseases may also be found. This is referred to as an unsolicited or incidental finding. 
-
-* Data usage (retention)
-
-The data entered into GeKnow will be retained in a non-identifying way to assist with further research. 
-
-
-* Possible results
-
-The Solution
------------
-
+### Post-test
+* Post-test views, which include the patient's actual risks based on test results
+* Links to resources/citations (such as OMIN) for both population risks and actual results
+* checklist of where to go from here
+* further referrals
+* Email this to me/Print this.
 
 Application/Relevance
 -------
