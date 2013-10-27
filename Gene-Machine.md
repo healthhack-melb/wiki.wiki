@@ -1,8 +1,8 @@
 Team Members
 -----
 
-* Andy Kitchen (Developer, [Silverpond](http://www.silverpond.com.au))
-* Jono Chang (Developer, [Silverpond](http://www.silverpond.com.au))
+* Andy Kitchen (Developer, [Silverpond](http://www.silverpond.com.au), @auastro)
+* Jono Chang (Developer, [Silverpond](http://www.silverpond.com.au), @jonochang)
 * Toby Sargeant (Data scientist, [Walter and Eliza Hall Institute](http://www.wehi.edu.au/))
 * Sally Hunter (Biologist, [Peter MacCallum Cancer Centre](http://www.petermac.org/))
 * Maria Doyle (Bioinformatician, [Peter MacCallum Cancer Centre](http://www.petermac.org/))
