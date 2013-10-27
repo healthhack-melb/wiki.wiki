@@ -30,7 +30,7 @@ Team Lead - [Leon-Gerard Vandenberg](http://www.linkedin.com/in/leongvandenberg/
 
 Melville Diagnostics P/L	_Executive_		
 * CSO/CEO/Founder [Dr. Robyn A. Lyndley](http://au.linkedin.com/pub/robyn-a-lindley/8/677/b66/) at robyn@melvilleanalytics.com
-* CFO [Remco Marcelis](http://au.linkedin.com/in/remcomarcelis) at remco@marcelis.com.au
+* CFO [Remco Marcelis](http://au.linkedin.com/in/remcomarcelis) at remco@marcelis.com.au 0400474228
 
 The Problem
 ----------
@@ -62,7 +62,15 @@ Melville Diagnostic's TSM Test identifies the protein source of mutations using 
 
 Targeted Somatic Mutation (TSM) test as per  [Cancer Genetics Journal](http://www.cancergeneticsjournal.org/article/PIIS2210776213000690/abstract)
 
-TSM Test is a inventive & novel genetic algorithm to discover and expose mutation data and DNA sequence(s) to identify the proteins that are the likely cause of the mutations which result in High level of specificity for all cancer tissue types for industry clinicians, pathologist, gene therapist, oncologist, etc. 
+**TSM Test provides Early diagnosis → PREVENTION OR TREATMENT before symptoms become evident**
+Provides people with suspect breast, colon, cervical or other tissue samples or undiagnosed illness with an indication as to whether or not rogue AID/APOBEC deaminase processes are actively causing mutations, to enable them to receive more targeted treatment and possibly avoid more invasive procedures or surgery. The test will identify which proteins are actively causing mutations to be generated
+
+Alternative genetic tests that rely on SNPs (single nucleotide polymorphisms) can only indicate cancer pre-disposition. Cytology tests are almost always used to diagnose cancer, with many results ‘uncertain’. These tests are only used once mutations generated result in abnormal cell growth.
+
+Clinicians and patients will therefore prefer to request our **Targeted Somatic Mutation (TSM) Test** to:
+- Possibly prevent unnecessary invasive and costly  procedures and treatments;
+- Provide information on active mutagenic agents that will enable more personalised treatment;
+- Provide patient reassurance and more certainly around a diagnosis that a suspect tissue is ‘benign’.
 
 4 Patents are pending for the suite of TSM tests and these applications (pending) are owned by Melville Diagnostics P/L. Melville Diagnostics executive are seeking partnerships/licensing & commercialisation funding.
 
