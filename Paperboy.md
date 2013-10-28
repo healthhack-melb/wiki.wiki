@@ -9,7 +9,7 @@ Team name & bio
 + Lyndon Maydwell - coder extraordinaire - (maydwell@gmail.com)
 + Fred Michna - GIS guru (frederick.michna@gmail.com)
 + Lilly Ryan - novice coder, idea bouncer
-+ Bronwyn Dixon - scientist
++ Bronwyn Dixon - Team Science Librarian
 
 
 <img src="http://sordina.binaries.s3.amazonaws.com/Paperboy-d7.jpg" alt="Paperboy" />
