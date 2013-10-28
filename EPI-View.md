@@ -1,4 +1,4 @@
-Team name & bio
+Team names & bios
 -----
 
 Matt Ritchie, Medical Researcher/Bioinformatician working in genomics (mritchie@wehi.edu.au)
@@ -7,7 +7,7 @@ Michael Walker, PhD student, MSB-group, Pathology, MDHS, Uni of Melbourne (walke
 
 Philip Goebel, Amateur Dev, Physiotherapist (philgoebel@gmail.com)
 
-John Kavadias, Software Architect+Engineer, Distributed Computing @scale, Machine Learning (johnkavadias@gmail.com)
+John Kavadias, Software Engineer+Architect, Computing @scale, Machine Learning (johnkavadias@gmail.com)
 (john.kavadias@alumni.unimelb.edu.au)
 
 The Problem
