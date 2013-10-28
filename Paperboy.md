@@ -13,6 +13,7 @@ Team name & bio
 
 
 <img src="http://sordina.binaries.s3.amazonaws.com/Paperboy-d7.jpg" alt="Paperboy" />
+
 Image produced for this project by Bradley David Santos
 http://www.bradleydavidsantos.net/
 The Problem
