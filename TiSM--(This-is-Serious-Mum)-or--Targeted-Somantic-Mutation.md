@@ -1,7 +1,7 @@
 Overview
 ============
 
-Our researcher friend [Dr. Robyn A. Lyndley](http://au.linkedin.com/pub/robyn-a-lindley/8/677/b66/) has a problem with automation of genomic data. Robyn has manually entered and managed sample & patient records with cancer mutation data and then create comparison frameworks for the TSM Test approach outlined in her paper published in [Cancer Genetics Journal](http://www.cancergeneticsjournal.org/article/PIIS2210776213000690/abstract) Volume 206, Issue 6 , Pages 222-226, June 2013
+Our researcher founder and CSO/CEO [Dr. Robyn A. Lyndley](http://au.linkedin.com/pub/robyn-a-lindley/8/677/b66/) has a problem with automation of genomic data. Robyn has manually entered and managed sample & patient records with cancer mutation data and then create comparison frameworks for the TSM Test approach outlined in her paper published in [Cancer Genetics Journal](http://www.cancergeneticsjournal.org/article/PIIS2210776213000690/abstract) Volume 206, Issue 6 , Pages 222-226, June 2013
 
 ***
 
@@ -13,7 +13,13 @@ Cancer Genetics 1 June 2013 (volume 206 issue 6 Pages 222-226 DOI: 10.1016/j.can
 
 ***
 
+See opportunity & vision for the future...
+http://venturebeat.com/2013/12/16/ibm-reveals-its-top-five-predictions-for-the-next-five-years/2/
 
+Doctors will use your DNA to keep you well
+Global cancer rates are expected to jump by 75 percent by 2030. IBM wants computers to help doctors understand how a tumor affects a patient down to their DNA. They could then figure out what medications will best work against the cancer, and fulfill it with a personalized cancer treatment plan. The hope is that genomic insights will reduce the time it takes to find a treatment down from weeks to minutes.
+
+“The ability to correlate a person’s DNA against the results of treatment with a certain protocol could be a huge breakthrough,” Meyerson said. It’ll be able to scan your DNA and find out if any magic bullet treatments exist that will address your particular ailment.
 
 HealthHack Team (name & bio's & mobile)
 -----
