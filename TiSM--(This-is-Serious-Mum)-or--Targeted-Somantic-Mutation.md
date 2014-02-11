@@ -35,7 +35,7 @@ Team Lead - [Leon-Gerard Vandenberg](http://www.linkedin.com/in/leongvandenberg/
 * [Rui Jui Chow](http://vetbook.org/wiki/index.php/Rui_Jie_Chow) at chow.ruijie@gmail.com (observer) 0402732695
 * Julie A. Klingsporn (observer/support)
 
-**Melville Diagnostics P/L**
+**GMDx Pty Ltd - formerly know as Melville Diagnostics P/L**
 _Executive_		
 * CSO/CEO/Founder [Dr. Robyn A. Lyndley](http://au.linkedin.com/pub/robyn-a-lindley/8/677/b66/) at robyn@melvilleanalytics.com
 * [vCFO](http://vCFO.com.au) [Remco Marcelis](http://au.linkedin.com/in/remcomarcelis) at remco@marcelis.com.au 0400474228
@@ -66,7 +66,7 @@ Criteria for success for solution was to achieve MVP status (with minimal testin
 
 Application/Relevance
 -------
-Melville Diagnostic's TSM Test identifies the protein source of mutations using a proprietary
+GMDx Diagnostic's TSM Test identifies the protein source of mutations using a proprietary
 
 Targeted Somatic Mutation (TSM) test as per  [Cancer Genetics Journal](http://www.cancergeneticsjournal.org/article/PIIS2210776213000690/abstract)
 
@@ -80,7 +80,7 @@ Clinicians and patients will therefore prefer to request our **Targeted Somatic 
 - Provide information on active mutagenic agents that will enable more personalised treatment;
 - Provide patient reassurance and more certainly around a diagnosis that a suspect tissue is ‘benign’.
 
-4 Patents are pending for the suite of TSM tests and these applications are owned by Melville Diagnostics P/L. Melville Diagnostics executive are seeking partnerships/licensing & commercialisation funding.
+4 Patents are pending for the suite of TSM tests and these applications are owned by GMDx P/L. GMDx executive are seeking partnerships/licensing & commercialisation funding.
 
 Datasets
 -------
