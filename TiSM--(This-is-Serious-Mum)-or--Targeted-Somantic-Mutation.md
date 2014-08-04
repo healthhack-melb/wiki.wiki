@@ -1,4 +1,5 @@
 Overview
+(updated 5 Aug 2014)
 ============
 
 Our researcher founder and CSO/CEO [Dr. Robyn A. Lyndley](http://au.linkedin.com/pub/robyn-a-lindley/8/677/b66/) has a problem with automation of genomic data. Robyn has manually entered and managed sample & patient records with cancer mutation data and then create comparison frameworks for the TSM Test approach outlined in her paper published in [Cancer Genetics Journal](http://www.cancergeneticsjournal.org/article/PIIS2210776213000690/abstract) Volume 206, Issue 6 , Pages 222-226, June 2013
@@ -24,7 +25,7 @@ Global cancer rates are expected to jump by 75 percent by 2030. IBM wants comput
 HealthHack Team (name & bio's & mobile)
 -----
 
-Team Lead - [Leon-Gerard Vandenberg](http://www.linkedin.com/in/leongvandenberg/) at leon.g.vandenberg@gmail.com   CXO -Silicon Valley experience 0421498731
+Team Lead - [Leon-Gerard Vandenberg](http://www.linkedin.com/in/leongvandenberg/) at leon.g.vandenberg@gmail.com   CXO -Silicon Valley experience 03 9024 3483
 -see [http://bit.ly/LGVandenberg](http://bit.ly/LGVandenberg)
 
 * [Eric Akeemana](http://www.linkedin.com/pub/eric-akmeemana/0/981/275) at eakmeemana@gmail.com  (.NET,C#) 0412485848
@@ -33,12 +34,12 @@ Team Lead - [Leon-Gerard Vandenberg](http://www.linkedin.com/in/leongvandenberg/
 * [Duy Q. Vu](http://www.ms.unimelb.edu.au/~duyv/) at duy.q.vu@gmail.com) (R programmer, Statistician) 0431412544
 * [Perryn Fowler](http://au.linkedin.com/pub/perryn-fowler/0/473/120) at perryn.fowler@gmail.com (Agile, Java, ReST, Progammer, ThoughtWorks) 0400438233
 * [Rui Jui Chow](http://vetbook.org/wiki/index.php/Rui_Jie_Chow) at chow.ruijie@gmail.com (observer) 0402732695
-* Julie A. Klingsporn (observer/support)
+* Julie A. Vandenberg (observer/support)
 
-**GMDx Pty Ltd - formerly know as Melville Diagnostics P/L**
+**[GMDx Pty Ltd](http://www.gmdx.co/) - formerly know as Melville Diagnostics P/L**
 _Executive_		
-* CSO/CEO/Founder [Dr. Robyn A. Lyndley](http://au.linkedin.com/pub/robyn-a-lindley/8/677/b66/) at robyn@melvilleanalytics.com
-* [vCFO](http://vCFO.com.au) [Remco Marcelis](http://au.linkedin.com/in/remcomarcelis) at remco@marcelis.com.au 0400474228
+* CSO/CEO/Founder [Dr. Robyn A. Lyndley](http://au.linkedin.com/pub/robyn-a-lindley/8/677/b66/) at robyn@gmdx.co
+* [vCFO](http://vCFO.com.au) [Remco Marcelis](http://au.linkedin.com/in/remcomarcelis) at remco@gmdx.co 0400474228
 
 The Problem
 ----------
