@@ -1,5 +1,5 @@
-Overview
-(updated 5 Aug 2014)
+****Overview
+(updated 17 July 2016)
 ============
 
 Our researcher founder and CSO/CEO [Dr. Robyn A. Lyndley](http://au.linkedin.com/pub/robyn-a-lindley/8/677/b66/) has a problem with automation of genomic data. Robyn has manually entered and managed sample & patient records with cancer mutation data and then create comparison frameworks for the TSM Test approach outlined in her paper published in [Cancer Genetics Journal](http://www.cancergeneticsjournal.org/article/PIIS2210776213000690/abstract) Volume 206, Issue 6 , Pages 222-226, June 2013
@@ -38,8 +38,8 @@ Team Lead - [Leon-Gerard Vandenberg](http://www.linkedin.com/in/leongvandenberg/
 
 **[GMDx Pty Ltd](http://www.gmdx.co/) - formerly know as Melville Diagnostics P/L**
 _Executive_		
-* CSO/CEO/Founder [Dr. Robyn A. Lyndley](http://au.linkedin.com/pub/robyn-a-lindley/8/677/b66/) at robyn@gmdx.co
-* [vCFO](http://vCFO.com.au) [Remco Marcelis](http://au.linkedin.com/in/remcomarcelis) at remco@gmdx.co 0400474228
+* CSO/CEO/Founder [Dr. Robyn A. Lyndley](http://au.linkedin.com/pub/robyn-a-lindley/8/677/b66/) at robyn.lindley@gmdxco.com
+* Matt Kilpatrick CFO GMDx Co via matt.kilpatrick@gmdxco.com 0488 244 244
 
 The Problem
 ----------
