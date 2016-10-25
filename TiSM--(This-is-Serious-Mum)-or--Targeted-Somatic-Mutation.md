@@ -1,3 +1,36 @@
+(update 25 October 2016)
+Robyn Lindley presents Lecture and receives R Douglas Wright Award
+http://melbuni.e-newsletter.com.au/link/id/zzzz57f1c2d6da225135Pzzzz57b2b0d720491222/page.html
+
+**THE HUNT FOR THE SOURCE OF MUTATIONS IN CANCER:**
+A story of discovery and innovation at the coalface
+
+Presented by
+ 
+Dr Robyn A. Lindley 
+Department of Pathology, Faculty of Medicine, Dentistry & Health Sciences, 
+The University of Melbourne and GMDx Co Pty Ltd
+ 
+Dr. Robyn A. Lindley is an Honorary Senior Fellow in the Department of Pathology, Faculty of Medicine, Dentistry & Health Sciences at the University of Melbourne. She is also an inventor, and Chief Scientific Officer (CSO) and Director of GMDx Co Pty Ltd. Her first degrees are in physics and informatics. But Robyn has morphed into an internationally recognized immunogeneticist who has been publishing on the molecular mechanisms of evolution and somatic hypermutation (SHM) in the immune system for almost two decades. SMH is the cellular mechanism responsible for antibody diversity.
+
+This journey began in 1996 when she joined with ANU Immunologists Edward J Steele and Robert V Blanden as co-authors of Lamarck’s Signature, a best-selling science book that laid out the scientific evidence for antibody diversity and the evolution of immune recognition via reverse transcription-coupled feedback loops.1 This was followed by a breakthrough paper in 2006 with ANU’s Edward J Steele and Georg F Weiller, that provided the first data-driven evidence for the reverse transcription-based mechanism in antibody producing cells.2  This was a crucial step for understanding the processes involved in the accumulation of unwanted genetic mutations in somatic cells that may ultimately give rise to cancer. In 2010, she published the highly regarded The Soma, that was a synthesis of evolutionary genetic mechanisms.3 In the same year, with Edward J Steele, it was shown that the diagnostic strand-biased mutation patterns are the same for mouse antibody genes, and for all human cancers analyzed (in part or in toto).4 The overwhelming conclusion was that all cancers displayed a similar form of dysregulated error prone somatic hypermutation that is normally tightly edited  in normal hypermutating B cells in the immune system.
+ 
+This research prompted some key questions: “What are the root causes of cancer in humans? and, “How can these be identified?” In mid-2012, Robyn Lindley began to answer these questions by interrogating several public mutation databases. Using her skills in recognizing patterns amongst complex series of numbers she shook off the pre-existing dogma that ‘mutations occur randomly’. She discovered that most mutations in the genes of cancer cells occur in a highly non-random fashion, and that the patterns observed are associated with proteins called deaminases that result in a high level of mutagenesis in cancer cells. Most mutations were found to occur at specific sites, codon-context motif signatures. The processes involved are referred to as Targeted Somatic Mutation (TSM). Realizing the diagnostic and prognostic potential of these findings, she began filing patent applications in late 2012.5 The first scientific paper describing TSM processes was published in Cancer Genetics in May 2013.6 Recently in 2016, she published a paper showing that some changes in TSM signatures arising in an individual can be used to predict progression or recurrence in ovarian cancer.7
+ 
+To fund this research Robyn has developed several scientific and commercial partnerships. The Victorian Government Department of State Development & Business Innovation has supported the development of a new clinical grade TSM test platform. GMDx Co Pty Ltd was established, and is now involved in clinical trials in cancer and viral disease to lay the foundations for a global genetic testing company. Using next generation genome-wide sequencing, the TSM test platform can identify the likely source of unwanted new mutations arising in an individual. These may be associated with the development of pre-cancerous conditions or cancer progression, such as might occur during and after immunotherapy for late stage cancers, or while suffering from a chronic viral infection such as hepatitis B virus (HBV). This is important because by identifying changes in the source of new mutations arising in an individual, clinicians will be better able to monitor and personalize treatment.
+ 
+With difficulties funding research, and scientific discoveries that break the rules of long-standing scientific dogma, the journey has not been easy. Yet, in this era of rapid and relatively cheap genome-wide sequencing, Robyn Lindley’s discoveries give straight forward biological meaning to cancer mutation signatures. She will tell this unfolding scientific story of the discovery of the underlying rules governing TSM and the path to funding clinical applications in a way all those interested will understand.
+ 
+References:
+ 1 Steele EJ, Lindley RA, Blanden RV 1998. Lamarck’s Signature: How retrogenes are changing Darwin’s Natural Selection. Ed. Paul Davies, Allen & Unwin.
+ 2 Steele EJ, Lindley RA, Wen J, Weiller GF 2006. Computational analyses show A-to-G mutations correlate with nascent mRNA hairpins at somatic hypermutation hotspots. DNA Repair 5:1346.
+3 Lindley RA 2010. The Soma: How our genes really work and why that changes everything. CYO Foundation, ISBN 1451525648.
+4 Steele EJ, Lindley RA 2010. Somatic mutation patterns in non-lymphoid cancers resemble the strand biased somatic hypermutation spectra of antibody genes. DNA Repair 9:600.
+5 Lindley RA 2014. Methods for determining the causes of somatic mutagenesis. PCT/AU2013/001275.
+6 Lindley RA 2013. The importance of codon context for understanding the Ig-like somatic hypermutation strand-biased patterns in TP53 mutations in breast cancer Codon structure flags TP53 mutation targets in breast cancer. Cancer Genetics 206:222.
+7 Lindley RA et al 2016. Targeted Somatic Mutation (TSM) profiles for serous ovarian adenocarcinoma predict the likelihood of recurrence. Cancer Medicine, In Press August 2016.
+
+
 ****Overview
 (updated 17 July 2016)
 ============
