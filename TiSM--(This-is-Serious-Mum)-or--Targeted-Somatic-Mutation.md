@@ -2,7 +2,8 @@
 Robyn Lindley presents Lecture and receives R Douglas Wright Award
 http://melbuni.e-newsletter.com.au/link/id/zzzz57f1c2d6da225135Pzzzz57b2b0d720491222/page.html
 
-**THE HUNT FOR THE SOURCE OF MUTATIONS IN CANCER:**
+## **THE HUNT FOR THE SOURCE OF MUTATIONS IN CANCER:**
+
 A story of discovery and innovation at the coalface
 
 Presented by
@@ -23,12 +24,19 @@ With difficulties funding research, and scientific discoveries that break the ru
  
 References:
  1 Steele EJ, Lindley RA, Blanden RV 1998. Lamarck’s Signature: How retrogenes are changing Darwin’s Natural Selection. Ed. Paul Davies, Allen & Unwin.
+
  2 Steele EJ, Lindley RA, Wen J, Weiller GF 2006. Computational analyses show A-to-G mutations correlate with nascent mRNA hairpins at somatic hypermutation hotspots. DNA Repair 5:1346.
+
 3 Lindley RA 2010. The Soma: How our genes really work and why that changes everything. CYO Foundation, ISBN 1451525648.
+
 4 Steele EJ, Lindley RA 2010. Somatic mutation patterns in non-lymphoid cancers resemble the strand biased somatic hypermutation spectra of antibody genes. DNA Repair 9:600.
+
 5 Lindley RA 2014. Methods for determining the causes of somatic mutagenesis. PCT/AU2013/001275.
+
 6 Lindley RA 2013. The importance of codon context for understanding the Ig-like somatic hypermutation strand-biased patterns in TP53 mutations in breast cancer Codon structure flags TP53 mutation targets in breast cancer. Cancer Genetics 206:222.
+
 7 Lindley RA et al 2016. Targeted Somatic Mutation (TSM) profiles for serous ovarian adenocarcinoma predict the likelihood of recurrence. Cancer Medicine, In Press August 2016.
+
 
 
 ****Overview
